@@ -1,8 +1,8 @@
 # State of the art
 The state of the art will review en summarize existing insights, analysis and products to:
-  * get a clear overview on the unique selling points of the innovation amidst the existing alternatives
-  * gather preliminary findings on the appeal of the solution for the intended target group 
-  * collect useful assets that help steer the development of the prototype
+  * Get a clear overview on the unique selling points of the innovation amidst the existing alternatives;
+  * Gather preliminary findings on the appeal of the solution for the intended target group; 
+  * Collect useful assets that help steer the development of the prototype
 
 The information gathered is baded on: 
   * Desk research 
@@ -10,63 +10,66 @@ The information gathered is baded on:
 
 There are 5 chapters tackling different questions: 
   1. What are the current habits and needs of informal caregivers of people living with dementia?
-  2. What are the current assitive technologies they use and existing technologies they could use to lower the burden of their     caregiving activities? 
+  2. What are the current assitive technologies they use and existing technologies they could use to lower the burden of their        caregiving activities? 
   3. What are drivers and barriers for adopting asistive technologies?
   4. What is the need-solution fit of the future innovation? 
   5. What are potential sensing technologies we might use for the prototype of the future innovation? 
 
-## 1. What are the habits informal caregivers? 
+## 1. What are the habits and needs of informal caregivers? 
+### What ar the habits of informal caregivers?
 There are 4 categories in which an informal caregiver takes on responsabilities: 
-Daily living: informal caregivers take on the responsibility to support the PLWD to perform daily tasks; coocking, cleaning, personal hyghiene, ... They either take over some of these tasks or help the PLWD to perform the tasks themselves
-Safety: informal caregivers take on a monitoring role, they check whether the PLWD is executing tasks correctly and they do not endanger themselves by for example showing them how it is done 
-Telecare:informal caregivers take on the medical surveillance role (e.g. medication adherence) and when they are not present, they will ask others (e.g. neighbours or nurse) to help or will check-in with them via virtual methods  
-Engagement and social participation: informal caregivers search for ways to connect with PLWD (e.g. taking pictures, ...) and find entertainment for PLWD (e.g. tv program) so they can have some me time. 
+**Daily living: **informal caregivers take on the responsibility to support the PLWD to perform daily tasks; coocking, cleaning, personal hyghiene, ... They either take over some of these tasks or help the PLWD to perform the tasks themselves
+**Safety: **informal caregivers take on a monitoring role, they check whether the PLWD is executing tasks correctly and they do not endanger themselves by for example showing them how it is done 
+**Telecare:**informal caregivers take on the medical surveillance role (e.g. medication adherence) and when they are not present, they will ask others (e.g. neighbours or nurse) to help or will check-in with them via virtual methods  
+**Engagement and social participation:** informal caregivers search for ways to connect with PLWD (e.g. taking pictures, ...) and find entertainment for PLWD (e.g. tv program) so they can have some me time. 
 
-What are the needs of informal caregivers? 
-Ability to let things go: As a caregiver you feel responsible for the safety (transportation, cooking, …), daily habits, hygiene,… of the PWLD. Fear and safety worries have the biggest impact on the life of a caregiver, which makes the biggest need being able to relax and let go for a minute. ​
-Lowering the burden: The caregiver becomes responsible for the caregiving on top of other daily responsibilities. This often entails: Organizing/Structuring the PLWD’s day., Household chores and hygiene of PLWD, Engaging and transporting PLWD (e.g. leisure activities or doctor) Therefore, the informal caregiver mainly needs solutions that can lower their burden of the above tasks to keep the workload manageable and they can focus on ‘caring’ in the true sense of the word​
-Connecting with the PLWD (person living with dementia): They need to learn how to reconnect with a loved one (what do they feel and how can they connect), but also being able to reach them when they are not physically present (e.g. having them pick up the phone)
+### What are the needs of informal caregivers? 
+**Ability to let things go:** As a caregiver you feel responsible for the safety (transportation, cooking, …), daily habits, hygiene,… of the PWLD. Fear and safety worries have the biggest impact on the life of a caregiver, which makes the biggest need being able to relax and let go for a minute. ​
+**Lowering the burden:** The caregiver becomes responsible for the caregiving on top of other daily responsibilities. This often entails: Organizing/Structuring the PLWD’s day., Household chores and hygiene of PLWD, Engaging and transporting PLWD (e.g. leisure activities or doctor) Therefore, the informal caregiver mainly needs solutions that can lower their burden of the above tasks to keep the workload manageable and they can focus on ‘caring’ in the true sense of the word​
+**Connecting with the PLWD (person living with dementia): **They need to learn how to reconnect with a loved one (what do they feel and how can they connect), but also being able to reach them when they are not physically present (e.g. having them pick up the phone)
 
-## 2. Existing assistive technologies 
+## 2. What are the current existing assistive technologies 
 
-Assitive technology can be defined as “any item, piece of equipment, or product system, whether acquired commercially, modified, or customized, that is used to increase, maintain, or improve functional capabilities of individuals with disabilities.”10 ​
+Assitive technology can be defined as “any item, piece of equipment, or product system, whether acquired commercially, modified, or customized, that is used to increase, maintain, or improve functional capabilities of individuals with disabilities."  ​
+
 It can be divided according to its purpose into
 supportive technologies, which help people to complete tasks;
 responsive technologies, which can help to control stress and raise alarms; and 
 preventive technologies, which can help to prevent harm and raise alarms
-They can range from simple devices (e.g. alarm clock) to very complex devices (e.g. automatic lighting or telecare) (Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6247949/)
+They can range from simple devices (e.g. alarm clock) to very complex devices (e.g. automatic lighting or telecare) 
+(Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6247949/)
 
-There are different technologies based on their purpose:
-Daily living: automated prompts and reminders, clocks and calendars, medication aids, locator devices, communication aids, ... 
-Safety: automatic lights, automatic shut off devices, water isolation devices, special plugs, fall sensors, telephone blockers, alarm or tracking for safer walking, ... 
-Telectare: community alarm, medication reminders, floods, devices to measure temperature, detection systems for absence from bed or chair, detection system for getting up at night, detection system for leaving the home, monitoring daily activity, ... 
-Engagement, social participation & leisure: digital photoframes, puzzles and games, electronic games and apps, sensory stimulation, mental stimulation, easy to use equipment (music, tv player, ...) ... 
+### There are different technologies based on their purpose:
+**Daily living:** automated prompts and reminders, clocks and calendars, medication aids, locator devices, communication aids, ... 
+**Safety: **automatic lights, automatic shut off devices, water isolation devices, special plugs, fall sensors, telephone blockers, alarm or tracking for safer walking, ... 
+**Telecare: **community alarm, medication reminders, floods, devices to measure temperature, detection systems for absence from bed or chair, detection system for getting up at night, detection system for leaving the home, monitoring daily activity, ... 
+**Engagement, social participation & leisure: **digital photoframes, puzzles and games, electronic games and apps, sensory stimulation, mental stimulation, easy to use equipment (music, tv player, ...) ... 
 (Source: https://www.alzheimers.org.uk/sites/default/files/migrate/downloads/factsheet_assistive_technology_%25E2%2580%2593_devices_to_help_with_everyday_living.pdf)
 
-Important disclaimer: “Assistive technology can never replace human contact and interaction and it should never be used for this purpose. Doing so may lead to feelings of isolation and loneliness for the person with dementia. It is also important to be aware that assistive technology will not eliminate risk. It can only assist people in improving their safety and wellbeing, not provide perfect solutions.” (Alzheimer Association p5 Assistive technology – devices to help with everyday living)
+**Important disclaimer:** “Assistive technology can never replace human contact and interaction and it should never be used for this purpose. Doing so may lead to feelings of isolation and loneliness for the person with dementia. It is also important to be aware that assistive technology will not eliminate risk. It can only assist people in improving their safety and wellbeing, not provide perfect solutions.” (Alzheimer Association p5 Assistive technology – devices to help with everyday living)
 
-Top 3 of most prevalent technologies in interreg region are:
-Tracking the location of PLWD
-Platform: community, sensibility, information, ... 
-Fall prevention/telecare alarm 
+### Top 3 of most prevalent technologies in interreg region are:
+1. Tracking the location of PLWD
+2. Platform: community, sensibility, information, ... 
+3. Fall prevention/telecare alarm 
 (Source: expert interviews)
 
-Top 3 technnology in other regions are mainly used as a reminder/scheduling assitant for the informal caregiver 
-Creating a calendar to organize caregiving schedules (19,5%)
-Create list or spreadsheets to track upcoming care activities (12,4%)
-Manage medication refill & prescription (11,3%)
+Top 3 technnology in **other regions** are mainly used as a **reminder/scheduling assitant** for the informal caregiver 
+1. Creating a calendar to organize caregiving schedules (19,5%)
+2. Create list or spreadsheets to track upcoming care activities (12,4%)
+3. Manage medication refill & prescription (11,3%)
 (Source: https://www.aarp.org/content/dam/aarp/research/surveys_statistics/ltc/2018/caregivers-technology-needs.doi.10.26419-2Fres.00191.002.pdf)
 
-Top 3 of sensor technology:
-Smoke detectors that provides an alarm when smoke incidence happens (100%) 
-Light sensors that turn on when someone passes by the sensor (24%) 
-Front door monitoring (12%) 
+**Top 3 **of **sensor technology**:
+1. Smoke detectors that provides an alarm when smoke incidence happens (100%) 
+2. Light sensors that turn on when someone passes by the sensor (24%) 
+3. Front door monitoring (12%) 
 --> Not only a lack of usage, but also lack of awareness of existing technology
 (Source: https://agelab.mit.edu/index.php/system/files/2018-12/2292-2803-1-SM.pdf)
 
-Types of assistive technologies: 
+### Types of assistive technologies: 
 
-a. Technologies that help with the resilience of the caregiver 
+**a. Technologies that help with the resilience of the caregiver **
 Resilience of the caregiver often determines whether a PLWD can remain living at home or needs to move to assisted living conditions.  As informal caregivers are a very important element in the care system, there are several support mechanisms in place for them to remain resilient.  The digital mechanisms are mainly platforms and online communities, providing them with the right information, access to support groups, … 
 Online learning content for caregivers: 
 e.g. https://www.dementie.be/vormingspakket-wat-werkt/
@@ -75,7 +78,7 @@ e.g. https://www.smartpatients.com/partners/fca
 Platforms that provide information to caregivers:
 e.g. https://www.alz.org/
 
-b. Technologies that support the caregiver in daily living activities 
+**b. Technologies that support the caregiver in daily living activities **
 When the stage of dementia evolves over time, the informal caregiver becomes more responsible for the different daily activities of the PLWD. Think of cooking, washing, medication adherence, etc. Some assisted technologies focus on supporting the caregiver taking over some of these tasks of the PLWD. These are mainly tasks for which you rely on memory, orientation or communication and affect their daily life. 
 
 Automated prompts and reminders: Over time it becomes a 24/7 activity for the caregiver to support the PLWD in their daily activities (washing, coocking, … but even simple tasks as taking a glass of water). This often overburdens the caregiver and impacts their resilience. Prompts and reminders that can support the caregiver in reminding the PLWD of tasks, can lower the burden of the caregiver.
@@ -158,13 +161,13 @@ Social: Connecting with the PLWD is important for the caregiver. They want to co
                 A virtual lifeline that reflects the life of the PLWD and their interests, making conversations easier by providing points to connect with the PLWD: e.g. https://soulcenter.be/digitaal-platform 
                 Loneliness video calls the PLWD at a given point in time to reduce loneliness and listen to their needs and concerns : e.g. https://www.youralcove.com/pages/stay-connected​
         
-Drivers and barriers to adopt assistive technologies
-Barriers: 
+## 3. Drivers and barriers to adopt assistive technologies
+### Barriers: 
 1. Literacy: Lack of awareness, sometimes informal caregivers do not know that these technologies exist. And if they do know about them, there are too many options, making the choice difficult: which one is the best? This goes hand in hand with a lack of time to learn about them
 2. Cost: Technology is perceived as very expensive
 3. Not me: Technology cannot beat the traditional ways of taking care (=me). There is a perception that technology will not provide improvement over current methods. E.g. calling a couple of times a day to check up on PLWD
 
-Adoption: 
+### Adoption: 
 1. Age: he generation of younger caregivers (18-49 years) are more open towards using technologies then the older caregivers (50+) resp. 8,5% versus 4.6%.  Although these numbers are rather low, 65% of the younger caregivers says they are likely to use technology versus 38% of the older ones.  Focusing on these younger generations can create more uptake. 
 2. Educating:Awareness about existing technologies, not knowing which one to choose or how they can improve the traditional ways of taking care of someone are main reasons for non uptake of technology, turning this around can create more uptake of technology.
 3. Peace of mind: Technology that offers peace of mind is what caregivers mostly want, while these technologies are attractive, they are also too costly and complex to use for a rare emergency situation. Creating less costly and less complex technologies that allow safety & wellbeing monitoring, will create uptake of technology. 
