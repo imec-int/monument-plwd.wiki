@@ -89,7 +89,7 @@ Despite these preventive actions, informal caregivers indicate they remain in a 
 Inadequate sleep has an impact on mood and behavior of the PLWD and informal caregiver.  As such providing a solution that contributes to better sleep, could increase the health and wellbeing of the informal caregiver. The first conceptual solution monitors whether a person with dementia is getting up at night (see figure 5). When this happens, the lights in the room towards the bathroom automatically switch on. The caregiver also receives an alarm so they can help the PLWD. In the bedroom a special alarm clock is present to indicate the right time of day and orient the PLWD in time and space. 
 
 
->![Picture 5](https://github.com/imec-int/monument-plwd/blob/main/images/image-5.png)
+>![Picture 5](https://github.com/imec-int/monument-plwd/blob/main/images/image-5.jpg)
 
 _Figure 5: Conceptual solution to monitor sleep and night wandering of PLWD._
 
@@ -104,7 +104,7 @@ To improve overall care, incorporated automatic alerts could help identify if th
 
 In general, informal caregivers try to avoid unsafe situations by taking precautions, going from hiding the car keys to installing sensor-based systems such as door locks or a camera system to monitor the person living with dementia. Safety may be affected by changes in the environment but also by dementia-related symptoms like confusion, memory loss and disorientation, limited mobility and coordination (source: https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/dementia-safety-issues#safety-inside-the-home-for-people-with-dementia). Many technological solutions exist to help prevent dangerous situations (e.g., smart button for cooking top) or warn the care circle in case a dangerous event takes place (e.g., fall monitor system). But unsafe events are unpredictable and inconsistent so there is no one-size-fit-all solution, which creates concern and puts a brake on the caregiver’s personal activities. 
 
->![Picture 6](https://github.com/imec-int/monument-plwd/blob/main/images/image-6.png)
+>![Picture 6](https://github.com/imec-int/monument-plwd/blob/main/images/image-6.jpg)
 ***
  
 _Figure 6: Conceptual solution to increase the safety of PLWD._
@@ -119,7 +119,7 @@ Several informal caregivers indicated this solution as the least attractive and 
 
 Participating in suitable activities can help a person with dementia to achieve purpose and pleasure. It can also play a role in in dealing with challenging behaviors . Exercise for example has a positive impact on their mood, sleep, maintenance of motor skills and social skills. Considering the positive impact, informal caregivers try to stimulate activities and task performance in the person living with dementia. Yet, dementia is also known to make everyday tasks difficult, especially as the disease evolves over time . There are several actions the informal caregivers already take to make task execution easier for PLWD. This can go from reminders (e.g., a note on the table or day calendar), to a step-by-step guide for simple tasks or even a demonstration for more complex actions allowing the PLWD to mirror the behavior (e.g., gardening). A solution that supports PLWD to execute tasks independently can contribute to the health and wellbeing of PLWD and expand their social and leisure activities. 
 
->![Picture 7](https://github.com/imec-int/monument-plwd/blob/main/images/image-7.png)
+>![Picture 7](https://github.com/imec-int/monument-plwd/blob/main/images/image-7.jpg)
 ***
 _Figure 7: Conceptual solution to guide PLWD in performing daily tasks and social activities._
 
@@ -132,7 +132,7 @@ Caregivers confirm that PLWD can no longer perform complex tasks which leads to 
 
 Restlessness and agitation are common behaviors in people living with dementia and understanding the root cause supports appropriate care. For example, when a strange noise causes agitation the caregiver knows how to reassure the PLWD .  Recognizing what is going on with PLWD can contribute to health and wellbeing, and communication between informal carers and PLWD. 
 
->![Picture 8](https://github.com/imec-int/monument-plwd/blob/main/images/image-8.png)
+>![Picture 8](https://github.com/imec-int/monument-plwd/blob/main/images/image-8.jpg)
 ***
  
 _Figure 8: Conceptual solution that allows the informal caregiver to monitor the stress level of PLWD_
