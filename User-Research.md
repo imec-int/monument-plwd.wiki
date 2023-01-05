@@ -31,8 +31,8 @@ The state of the art highlighted that the most common problems correspond to fou
 
 During the one-on-one interviews we asked the informal caregivers (n=7) to exemplify how the identified problems interfere with their caring activities and plot the problem on a graph according to the frequency and impact on their lives (see figure 1). The mapping exercise allows us to estimate which solutions would improve the lives of the informal caregiver the most and is worth investing is (need-solution fit).
 
-![](Picture 1.png)
-
+>![Picture 1](https://user-images.githubusercontent.com/67425520/210796845-f71c4581-0647-4357-9767-95ed0bbf8c2f.png)
+***
 _Figure 1:Graph representing how informal caregivers plot the problems they encounter in terms of frequency and impact.  _ 
 
 Overall, informal caregivers master daily tasks and challenging situations related to safety (see appendix A), but they experience difficulties with health and wellbeing, communication, and social and leisure activities, in that order of importance. The caregivers however indicated that communication solutions should focus on communication with the PLWD instead of telecare systems that rather aim at supporting safety. The interview also pointed out that both the safety of the PLWD and the informal caregiver should be taken into consideration.
