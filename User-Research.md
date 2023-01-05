@@ -79,7 +79,7 @@ Altogether, this behavior has a high impact on informal caregivers living togeth
 To avoid incidents, the informal caregiver removes certain objects to prevent bumping into them or extra barriers are installed for the safety of the PLWD (e.g., stairs safety gate). 
 Besides these mechanical solutions, digital alternatives also support PLWD at night:   
 -	Lighting up certain areas for visibility and guidance
-	* Leave on the bathroom lights
+        * Leave on the bathroom lights
         * Motion sensors with lights 
         * Mobile lights placed in such a way they light up the direction towards the bathroom for example
 -	Special alarm clocks projecting and indicating time of day, trying to orient PLWD in time and space
@@ -157,6 +157,141 @@ The primary informal caregiver, often the life partner, has the main responsibil
 The remote monitoring concept deploys technology to assist and track PLWD from a distance, follow up on the situation and gather relevant data using an online platform (see appendix A, figure A3). Through the platform, information can be easily exchanged between the primary and other informal caregivers like friends and family. This approach should reduce the number of tasks for the primary caregiver, leaving room to focus on work or studies and pursue private activities. Increasing resilience of the primary caregiver ensures that PLWD can continue living at home. 
 
 Based on the state of the art and the interview, the prototype aims for (primary) informal caregivers living with a person with young onset dementia who are open to use technology to cover (part of) their tasks. The older informal caregivers are more resistant because they fear technology might replace human contact and are more protective of their caring experience. The wireframes developed for this concept were evaluated with the informal caregivers in multiple iterations to improve the application.
+
+
+## First iteration – prototype with sensory monitor and diary 
+
+The solution monitors several parameters of PLWD: number of steps, sleep, heart rate and mood. The first three parameters can be measured using wearables, whereas the mood is determined by the informal caregiver with a scoring mechanism. To detect disease evolutions over time, notes can be added in the system and linked with an activity or event. Figure 9 and figures A4 - A5 display the mobile application wireframes developed for this concept.
+
+>![image](https://user-images.githubusercontent.com/67425520/210746973-ac1b2373-6afb-4e2a-bae5-7ca294352459.png)
+***
+_Figure 9: Wireframes developed for the initial concept displayed on a smartphone. The wireframe on the left shows the homepage with an overview of measured parameters, the wireframe on the right indicates the mood scoring page_
+
+According to the Global Deterioration Scale (CGS) there are 7 stages of dementia :
+1.	No cognitive decline 
+2.	Very mild cognitive decline
+3.	Mild cognitive decline
+4.	Moderate cognitive decline
+5.	Moderately severe cognitive decline
+6.	Severe cognitive decline
+7.	Very severe cognitive decline
+
+In line with the goal of the project, the prototype will mainly focus on early and mid-stages (stages 4, 5 and 6) as these are the stages for which the person has received a diagnosis but still functions independent and/or lives at home. During the interviews we’ve noticed that depending on the stages, the primary informal caregiver of a person living with young onset dementia will be interested in different features. Therefore, we’ve decided to develop a modular prototype that can be adjusted to the caregiver’s needs instead of the stage of dementia. To estimate which functionalities are most interesting to include, we summarize the most common symptoms for PLWD stage 4-6 below. 
+
+In stage 4, PLWD have a moderate cognitive decline which can lead to the following symptoms: 
+-	Difficulty concentrating
+-	Forgets recent events
+-	Cannot manage finances
+-	Cannot travel alone to new places
+-	Difficulty completing tasks
+-	In denial about symptoms
+-	Socialization problems, resulting in withdrawal from friends or family
+-	Physician detects cognitive problems
+Stage 4 lasts approximately 2 years and PLWD in this stage still try to perform their activities independently. 
+
+In stage 5, the mid-stage with moderately severe cognitive decline which lasts on average 1,5 years, we witness following signs and symptoms: 
+-	Major memory deficiencies
+-	Need assistance with activities of daily living (ADL) like dressing, bathing, etc.
+-	Forgets details like address or phone number
+-	Doesn’t know time or date
+-	Doesn’t know where they are
+The caring responsibility of the primary informal caregiver slowly grows during this stage, as well as anxiety when not around.
+
+Stage 6 lasts 2,5 years and is characterized by severe cognitive decline and displays following symptoms:
+ 
+-	Cannot carry out ADL without help
+-	Forgets names of family members
+-	Forgets recent events
+-	Forgets major events in past
+-	Difficulty counting down from 10
+-	Incontinence (loss of bladder control)
+-	Difficulty speaking
+-	Personality and emotional changes
+-	Delusions
+-	Compulsions
+-	Anxiety
+
+
+At stage 6 it becomes nearly impossible for PLWD to stay home alone. Therefore, the primary informal caregiver must either stay at home or rely on other caregivers like friends and family or professional caregivers such as volunteers, nurses, or day-care to support in the caring activities. 
+
+The primary informal caregivers found sensory monitoring important especially for stage 4 and 5. The secondary informal caregivers on the other hand showed more interest in the journaling possibility of the concept - they only get part-time involved in a later stage (5-6) and could use this tool to inform and be informed. Because the primary informal caregiver, our main target, is not yet convinced about the added value of the journaling aspect (see appendix A, figures A6-A7) we decided to focus on the sensory part of the prototype.
+
+
+## Second iteration – location tracker prototype
+
+The primary informal caregivers are mainly interested to monitor location, activity, sleep, and hygiene, without acting as ‘Big Brother’. Monitoring reassures the caregiver that the PLWD is self-reliant when home alone, which contributes to the (mental) health and wellbeing of the caregiver. 
+
+Knowing the exact whereabouts of PLWD via location tracking is desirable at different stages of the disease (see figure 10). Insight into the daily activities of PLWD such as sleeping and showering are informative for the caregiver but are not perceived as a must. To safeguard the patient’s privacy, the prototype will focus on location tracking. 
+
+>![image](https://user-images.githubusercontent.com/67425520/210749310-13497ca3-4ecd-47c4-988e-6efd40dddc48.png)
+***
+_Figure 10: Picture demonstrating the risk of getting lost at the different stages of dementia. When you live at home with family, which is a typical situation during the early stages of young onset dementia, the risk is medium level. To reduce the risk, PLWD should be accompanied or tracked using location technology. (Source: https://brainxchange.ca/Public/Files/Safety/PLWD-who-go-missing.aspx)_
+
+Especially in the early stages informal caregivers motivate PLWD to remain active throughout the day as this contributes to slower cognitive decline, greater social interactions, independence, improved self-esteem, and a better mood . PLWD are stimulated to leave the house to go to the bakery, ride the bike, visit friends, and more. To ensure PLWD remember the way back home, the informal caregiver works out fixed routes and routines with them. 
+
+Currently, common GPS locators incorporated in smartphones are being used, but these tracking devices do not fulfil the needs of PLWD and the informal caregiver. These applications require the carer to log in if they wish to access the location data, implying that unexpected situations will most likely remain unnoticed. PLWD on the other hand want to maintain their independence but existing applications need action from their side – push an alarm button – to notify the informal caregiver when they get lost.  
+
+Feedback provided by the primary informal caregivers point towards a system that generates notifications when PLWD deviate from their usual pattern, potentially indicating PLWD are lost or wandering. Adding other caregivers involved to the prototype is also specified as a desirable feature so location data can be shared (see figure 11-12). 
+
+>![image](https://user-images.githubusercontent.com/67425520/210749506-86af7d26-3de3-4f19-ae13-e1b526963090.png)
+***
+ 
+_Figure 11: Example of the caregiver wireframe. The primary informal caregiver can add other informal caregivers to the prototype and indicate if they should be able to track and share location data of the PLWD._
+
+>![image](https://user-images.githubusercontent.com/67425520/210749641-31528367-4239-4276-8f51-fe264bd26467.png)
+***
+ 
+_Figure 12: Example of the wireframe to track the location of Frank, a person diagnosed with dementia. The activity log is available for review and notifications are sent to the responsible informal caregiver when Frank deviates from the predicted route._
+
+Informal caregivers had an overall preference for a smartwatch to monitor location. An elegant and discrete design, and an easy-to-read clock to help PLWD orient in time, could motivate them to wear the tracker continuously. The insights gathered so far made it possible to determine the minimal scope for prototype development (see figure 13):
+* The prototype will make use of a smartwatch
+* The application is used to track the location of PLWD
+* Calendar events can be added in the application
+* Other caregivers can be added in the application
+* The application sends a notification to the indicated contact person when the PLWD deviates from their normal/expected behavior
+
+>![image](https://user-images.githubusercontent.com/67425520/210749854-7a28e448-b9a2-4482-a99c-5e33ac5c45d9.png)
+***
+_Figure 13: Visual representation of the minimal scope to develop the remote monitoring prototype._
+
+## Third iteration – remote tracking devices
+
+According to the state of the art, several off the shelf devices are available that allow location tracking of PLWD. Some of these tracking devices include an alarm button as a safety mechanism for PLWD to press when they are lost. Others enable two-way voice communication, which allows to make a connection and the ability to help the PLWD from a distance. These devices come in different forms and shapes like watches, necklace or inserts in the shoe. 
+
+Devices as described above often have a stigmatizing effect and don’t fit in everyday life. As a pragmatic solution, PLWD use smartphone applications such as WhatsApp location tracking. This however implies PLWD should carry their smartphone with them all the time. The informal caregivers indicated during earlier iterations that some PLWD, especially in early-stage young dementia, would prefer a regular smartwatch without alarm button as a location tracker. Having a smartwatch including a tracker and SIM card has the advantage to monitor location even when a smartphone is not in the vicinity. When the device can integrate other systems, extra functionalities could be added with a user-friendly interface.  
+
+We added an addendum to the state-of-the-art study and created a new search for smartwatches that have these functionalities. Table 1 provides an overview of the most relevant features of the currently available smartwatches that meet our requirements. 
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+WEAR OS smartwatches | Price (euro) | SIM card | Activity | Battery in smart mode (days) | Sleep tracking | Heart rate monitoring | Google assistance | GPS | Waterproof (minutes)
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
+Fossil Gen 5LTE | 300 | yes | yes | 1.5 | yes | yes | yes | yes | Yes
+Galaxy watch4 | 200 | yes | yes | 2 | yes | yes | yes | yes | yes (30’)
+Galaxy watch4 classic LTE | 300 | yes | yes | 2 | yes | yes | yes | yes | yes (30’)
+Mobvoi TicWatch Pro LTE | 300 | yes | yes | 3 (or 2) | yes | yes | yes | yes | yes
+Montblanc Summit 2 | 1200 | yes | yes | 1 | yes | yes | yes | yes | yes
+Montblanc Summit Lite | 800 | yes | yes | 1 | yes | yes | yes | yes | yes
+
+</html>
+
+_Table 1: Overview of smartwatches that can be used as independent location tracker and their functionalities._
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
