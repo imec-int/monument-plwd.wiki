@@ -39,7 +39,7 @@ Overall, informal caregivers master daily tasks and challenging situations relat
 
 Health and wellbeing of the informal caregiver seemed the most impactful for three reasons (see figure 2): (1) they feel like they are slowly losing their partner and the (intimate) connection they used to have. The grief of losing someone that is mentally gone but physically still there makes them search for different ways in which they can still hold on to the past. Informal caregivers search for alternative ways to revive the connection via songs they both like, showing pictures of the past, or finding new activities. While the grief evolves, (2) the loneliness increases. Informal caregivers are often withdrawn from previous habits and lifestyles, and their social circle cannot provide the (emotional) support they need. They start feeling lonely and want to connect with likeminded individuals that truly understand what they are going through (e.g., the loss, the frustration, the challenges and how to cope) and want to be able to express their feelings (e.g., ability to vent without feeling guilty). Informal caregivers that regularly visit their psychologist or belong to a community of other caregivers report more positive on their wellbeing. As taking care of a person living with dementia becomes a fulltime job, (3) it also becomes harder to relax and take some time for themselves. They feel like they are continuously occupied with the PLWD and struggle to switch off in their own free time.
 
-> ![image](https://user-images.githubusercontent.com/67425520/210588771-f2584e04-b744-4c1d-90f3-e0a81ea5141b.png)
+>![Picture 2](https://github.com/imec-int/monument-plwd/blob/main/images/image-2.png)
 ***
 
 
@@ -49,7 +49,7 @@ _Figure 2: Overview of health and wellbeing challenges and current practices tha
 **Communication** is directly linked to the wellbeing of the informal caregiver. As the disease evolves over time, it becomes very challenging to interact with PLWD. Dementia affects the brain's temporal lobe which influences the ability to process language. Even in early-stage dementia, caregivers may notice a decline in formal language (vocabulary, comprehension, and speech production), something all humans rely on to communicate verbally . By asking questions and trying to understand context by making PLWD to point out important elements, together with lots of patience, the informal caregivers uncover what the PLWD is trying to say. 
 Dementia also changes a person’s ability to use reason and logic, which may lead to arguments. Because you cannot win an argument from someone whose brain is incapable of processing logic, caregivers often simply acquiesce or avoid discussion with PLWD (see figure 3 for an overview).
 
->![image](https://user-images.githubusercontent.com/67425520/210733606-bea73ff5-5a6d-4329-9454-d530f811df06.png)
+>![Picture 3](https://github.com/imec-int/monument-plwd/blob/main/images/image-3.png)
 ***
 _Figure 3: Overview of tasks and challenges related to communication and current practices that are implemented to improve the problem._
 
@@ -57,7 +57,7 @@ _Figure 3: Overview of tasks and challenges related to communication and current
 
 Although supporting the PLWD in their daily activities takes up a lot of time of the informal caregiver and daily problems occur (e.g., resistance to wash themselves), the impact on the informal caregiver remains limited (see appendix A, figure A1). The same applies to the PLWD’s safety (see appendix A, figure A2), although anticipating to unsafe situations is very difficult because it is not based on a habit or recurring behavior. Once the endangering behavior starts to repeat itself (e.g., repeated falling), PLWD have reached the tipping point where they can no longer live at home. In certain cases, the safety of the informal caregiver may also be compromised. This often occurs when the PLWD is suffering from psychotic attacks and becomes aggressive towards the caregiver.
 
->![image](https://user-images.githubusercontent.com/67425520/210734209-d7db5c0a-bade-4c2e-a22d-e5f8ebda1754.png)
+>![Picture 4](https://github.com/imec-int/monument-plwd/blob/main/images/image-4.png)
 ***
  
 _Figure 4: Overview of tasks and challenges of caregivers' social and leisure activities and current practices that are implemented to improve the problem._
@@ -89,7 +89,7 @@ Despite these preventive actions, informal caregivers indicate they remain in a 
 Inadequate sleep has an impact on mood and behavior of the PLWD and informal caregiver.  As such providing a solution that contributes to better sleep, could increase the health and wellbeing of the informal caregiver. The first conceptual solution monitors whether a person with dementia is getting up at night (see figure 5). When this happens, the lights in the room towards the bathroom automatically switch on. The caregiver also receives an alarm so they can help the PLWD. In the bedroom a special alarm clock is present to indicate the right time of day and orient the PLWD in time and space. 
 
 
-![image](https://user-images.githubusercontent.com/67425520/210735608-54fb966a-b72b-48b5-adf3-9229f45e56d9.jpeg)
+>![Picture 5](https://github.com/imec-int/monument-plwd/blob/main/images/image-5.png)
 
 _Figure 5: Conceptual solution to monitor sleep and night wandering of PLWD._
 
@@ -104,8 +104,8 @@ To improve overall care, incorporated automatic alerts could help identify if th
 
 In general, informal caregivers try to avoid unsafe situations by taking precautions, going from hiding the car keys to installing sensor-based systems such as door locks or a camera system to monitor the person living with dementia. Safety may be affected by changes in the environment but also by dementia-related symptoms like confusion, memory loss and disorientation, limited mobility and coordination (source: https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/dementia-safety-issues#safety-inside-the-home-for-people-with-dementia). Many technological solutions exist to help prevent dangerous situations (e.g., smart button for cooking top) or warn the care circle in case a dangerous event takes place (e.g., fall monitor system). But unsafe events are unpredictable and inconsistent so there is no one-size-fit-all solution, which creates concern and puts a brake on the caregiver’s personal activities. 
 
-![image](https://user-images.githubusercontent.com/67425520/210735846-808d92ed-466b-487b-b135-ef4a47d25eef.jpeg)
-
+>![Picture 6](https://github.com/imec-int/monument-plwd/blob/main/images/image-6.png)
+***
  
 _Figure 6: Conceptual solution to increase the safety of PLWD._
 
@@ -119,7 +119,7 @@ Several informal caregivers indicated this solution as the least attractive and 
 
 Participating in suitable activities can help a person with dementia to achieve purpose and pleasure. It can also play a role in in dealing with challenging behaviors . Exercise for example has a positive impact on their mood, sleep, maintenance of motor skills and social skills. Considering the positive impact, informal caregivers try to stimulate activities and task performance in the person living with dementia. Yet, dementia is also known to make everyday tasks difficult, especially as the disease evolves over time . There are several actions the informal caregivers already take to make task execution easier for PLWD. This can go from reminders (e.g., a note on the table or day calendar), to a step-by-step guide for simple tasks or even a demonstration for more complex actions allowing the PLWD to mirror the behavior (e.g., gardening). A solution that supports PLWD to execute tasks independently can contribute to the health and wellbeing of PLWD and expand their social and leisure activities. 
 
->![image](https://user-images.githubusercontent.com/67425520/210741523-fb92dfef-23e7-435f-917c-6a52c8dae52d.jpeg)
+>![Picture 7](https://github.com/imec-int/monument-plwd/blob/main/images/image-7.png)
 ***
 _Figure 7: Conceptual solution to guide PLWD in performing daily tasks and social activities._
 
@@ -132,7 +132,7 @@ Caregivers confirm that PLWD can no longer perform complex tasks which leads to 
 
 Restlessness and agitation are common behaviors in people living with dementia and understanding the root cause supports appropriate care. For example, when a strange noise causes agitation the caregiver knows how to reassure the PLWD .  Recognizing what is going on with PLWD can contribute to health and wellbeing, and communication between informal carers and PLWD. 
 
->![image](https://user-images.githubusercontent.com/67425520/210741801-8a6cc4c4-f962-428c-b299-f27a551f53af.jpeg)
+>![Picture 8](https://github.com/imec-int/monument-plwd/blob/main/images/image-8.png)
 ***
  
 _Figure 8: Conceptual solution that allows the informal caregiver to monitor the stress level of PLWD_
@@ -163,7 +163,7 @@ Based on the state of the art and the interview, the prototype aims for (primary
 
 The solution monitors several parameters of PLWD: number of steps, sleep, heart rate and mood. The first three parameters can be measured using wearables, whereas the mood is determined by the informal caregiver with a scoring mechanism. To detect disease evolutions over time, notes can be added in the system and linked with an activity or event. Figure 9 and figures A4 - A5 display the mobile application wireframes developed for this concept.
 
->![image](https://user-images.githubusercontent.com/67425520/210746973-ac1b2373-6afb-4e2a-bae5-7ca294352459.png)
+>![Picture 9](https://github.com/imec-int/monument-plwd/blob/main/images/image-9.png)
 ***
 _Figure 9: Wireframes developed for the initial concept displayed on a smartphone. The wireframe on the left shows the homepage with an overview of measured parameters, the wireframe on the right indicates the mood scoring page_
 
@@ -223,7 +223,7 @@ The primary informal caregivers are mainly interested to monitor location, activ
 
 Knowing the exact whereabouts of PLWD via location tracking is desirable at different stages of the disease (see figure 10). Insight into the daily activities of PLWD such as sleeping and showering are informative for the caregiver but are not perceived as a must. To safeguard the patient’s privacy, the prototype will focus on location tracking. 
 
->![image](https://user-images.githubusercontent.com/67425520/210749310-13497ca3-4ecd-47c4-988e-6efd40dddc48.png)
+>![Picture 10](https://github.com/imec-int/monument-plwd/blob/main/images/image-10.png)
 ***
 _Figure 10: Picture demonstrating the risk of getting lost at the different stages of dementia. When you live at home with family, which is a typical situation during the early stages of young onset dementia, the risk is medium level. To reduce the risk, PLWD should be accompanied or tracked using location technology. (Source: https://brainxchange.ca/Public/Files/Safety/PLWD-who-go-missing.aspx)_
 
@@ -233,12 +233,12 @@ Currently, common GPS locators incorporated in smartphones are being used, but t
 
 Feedback provided by the primary informal caregivers point towards a system that generates notifications when PLWD deviate from their usual pattern, potentially indicating PLWD are lost or wandering. Adding other caregivers involved to the prototype is also specified as a desirable feature so location data can be shared (see figure 11-12). 
 
->![image](https://user-images.githubusercontent.com/67425520/210749506-86af7d26-3de3-4f19-ae13-e1b526963090.png)
+>![Picture 11](https://github.com/imec-int/monument-plwd/blob/main/images/image-11.png)
 ***
  
 _Figure 11: Example of the caregiver wireframe. The primary informal caregiver can add other informal caregivers to the prototype and indicate if they should be able to track and share location data of the PLWD._
 
->![image](https://user-images.githubusercontent.com/67425520/210749641-31528367-4239-4276-8f51-fe264bd26467.png)
+>![Picture 12](https://github.com/imec-int/monument-plwd/blob/main/images/image-12.png)
 ***
  
 _Figure 12: Example of the wireframe to track the location of Frank, a person diagnosed with dementia. The activity log is available for review and notifications are sent to the responsible informal caregiver when Frank deviates from the predicted route._
@@ -250,7 +250,7 @@ Informal caregivers had an overall preference for a smartwatch to monitor locati
 * Other caregivers can be added in the application
 * The application sends a notification to the indicated contact person when the PLWD deviates from their normal/expected behavior
 
->![image](https://user-images.githubusercontent.com/67425520/210749854-7a28e448-b9a2-4482-a99c-5e33ac5c45d9.png)
+>![Picture 13](https://github.com/imec-int/monument-plwd/blob/main/images/image-13.png)
 ***
 _Figure 13: Visual representation of the minimal scope to develop the remote monitoring prototype._
 
@@ -283,7 +283,7 @@ _Table 1: Overview of smartwatches that can be used as independent location trac
 
 During one of the study visits presented by HZ University of Applied Sciences in February 2022 an additional system was introduced to the MONUMENT partners, namely [FreeWalker – Moving Safely, Living Independently – AAL Programme (freewalker-aal.eu)](https://www.sciencedirect.com/science/article/pii/S2214782921000828). FreeWalker remains in a research stage, but some elements were made commercially available by SafetyTracer (https://www.safetytracer.eu/). SafetyTracer has several devices – kompy devices (see figure 14) – with similar functionalities and different formfactors which complies with the personalised preferences of PLWD.
 
->![image](https://user-images.githubusercontent.com/67425520/210752919-a67f69ff-3b10-40be-8898-3523eb5b99b6.png)
+>![Picture 14](https://github.com/imec-int/monument-plwd/blob/main/images/image-14.png)
 ***
 _Figure 14: Overview of available kompy devices and applications. (Source: https://www.safetytracer.eu/de-kompy)_
 
@@ -303,7 +303,7 @@ For the minimal scope prototype, we developed a web application integrating the 
 ### 1.	Login/sign-up page
 The login/sign-up page indicates what the website can be used for. To use the application, the informal caregiver must first create an account in three steps: add personal information, information about the PLWD, and the setup of the kompy watch (can be skipped) (see figure 15).
 
->![image](https://user-images.githubusercontent.com/67425520/210753263-52597499-37a7-480b-be09-f9860fdc6249.png)
+>![Picture 15](https://github.com/imec-int/monument-plwd/blob/main/images/image-15.png)
 ***
 _Figure 15: Screenshots from the web application developed for the remote monitoring prototype. After entering the welcoming page (upper image), the informal caregiver must sign up and create an account through 4 consecutive steps (lower images, from left to right)_
 
@@ -311,14 +311,14 @@ _Figure 15: Screenshots from the web application developed for the remote monito
 
 Once the informal caregiver has logged in, they arrive at the homepage. This page gives an overview of the calendar and the care circle. The menu bar at the top, allows the user to navigate between the different features (see figure 16). 
 
->![image](https://user-images.githubusercontent.com/67425520/210753744-b83c46d2-7318-44fb-9805-979bdd17fb17.png)
+>![Picture 16](https://github.com/imec-int/monument-plwd/blob/main/images/image-16.png)
 ***
 _Figure 16: Screenshot from the web application’s homepage, providing an overview of the care circle and the calendar._
 
 ### 3.	Location 
 The location page indicates the current position of the kompy watch using an address stamp. If the location cannot be found, the last known position is displayed with a timestamp (see figure 17). It is important to note that the kompy watch uses a GPS signal, making it more difficult to track locations inside a building, and it can take up to five minutes to detect a GPS signal when going outside. 
 
->![image](https://user-images.githubusercontent.com/67425520/210753913-60f1623c-24f9-4b73-8882-19bddc3457a6.png)
+>![Picture 17](https://github.com/imec-int/monument-plwd/blob/main/images/image-17.png)
 ***
 _Figure 17: Screenshot from the location page of the web application. The last known position of the PLWD is indicated with a blue dot on a map._
 
@@ -328,7 +328,7 @@ The informal caregiver can create a care circle, containing a group of people in
 * Access to calendar: never/read/read and edit
 * Access to care circle: never/read/read and edit
 
->![image](https://user-images.githubusercontent.com/67425520/210754117-ad0b42ad-4d12-414c-b721-61a3055f9569.png)
+>![Picture 18](https://github.com/imec-int/monument-plwd/blob/main/images/image-18.png)
 ***
 _Figure 18: Screenshot from the webapplication providing information about the PLWD's care circle (top) and showing the option to add other informal caregivers or contact persons (bottom) _
 
@@ -336,21 +336,21 @@ _Figure 18: Screenshot from the webapplication providing information about the P
 
 The calendar feature allows the informal caregiver to schedule an event or an appointment for PLWD (see figure 19). When adding a new appointment, a contact person has to be assigned so a notification can be sent in case the PLWD is late. Contact persons can be part of the care circle but also external people like a hairdresser or physiotherapist. 
 
->![image](https://user-images.githubusercontent.com/67425520/210754626-1677004d-5e92-43e2-9809-f7dd86c6e13b.png)
+>![Picture 19](https://github.com/imec-int/monument-plwd/blob/main/images/image-19.png)
 ***
 Figure 19: Screenshot from the calendar page providing an overview of the PLWD's planned events (top) and the option to add an event (bottom)
 
 ### 6.	Notification system
 When the PLWD is 10 minutes late for a registered appointment, the informal caregiver and the assigned contact persons receive a text message and an email (see figure 20). The message contains a link to the location page of the web app to check the actual position of the PLWD, the phone number of the PLWD (if available) and the phone numbers of the other contact persons. The web link remains valid until 20 minutes after the end of the appointment. 
 
->![image](https://user-images.githubusercontent.com/67425520/210754840-428333b3-342d-4852-a0d6-db96010288be.png)
+>![Picture 20](https://github.com/imec-int/monument-plwd/blob/main/images/image-20.png)
 ***
 _Figure 20: Example of an email notification generated by the web application when the PLWD is late for a scheduled appointment._
 
 ### 7.	User interactions
 We organised several user experience (UX) tests with informal carers to validate the requirements and collect input for further improvements. Throughout the UX test we asked the end users to create an account, add someone to the care circle and add a relevant calendar event. During the first round of user testing, the integration with the kompy watch seemed unsuccessful. Therefore, we’ve included a feature to simulate that a PLWD is late for a calendar event to be able to trigger notifications (see figure 21). The figure below (figure 21) shows a visual presentation of this simulation feature.
 
->![image](https://user-images.githubusercontent.com/67425520/210755008-26c10dfe-4c29-42f3-9b0d-cce24953ca89.png)
+>![Picture 21](https://github.com/imec-int/monument-plwd/blob/main/images/image-21.png)
 ***
 _Figure 21: Screenshot from the web application showing the simulation feature to test the notification system._
 
@@ -378,7 +378,7 @@ _Thereafter, he adds an appointment at the Odense House at 16:00 to the calendar
 
 The primary caregiver took the role as caregiver. The Odense house contact and the PLWD were played by two employees of the Odense House in Mechelen. We decided not to include the PLWD at this stage of the testing for safety reasons and to avoid panic or confusion the role play might cause.
 
->![image](https://user-images.githubusercontent.com/67425520/210768415-7f7dd0fc-7be8-4cf3-afc6-08aaf6eb6e58.jpeg)
+>![Picture 22](https://github.com/imec-int/monument-plwd/blob/main/images/image-22.png)
 ***
 _Figure 22: Picture taken during the role play testing the remote monitoring prototype_
 
@@ -449,7 +449,7 @@ Informal caregivers are pivotal figures in the primary care of people with demen
  
 Compared to currently available technologies, our prototype tracks the location of PLWD taking into their independence and privacy. Only when the location deviates from what was expected based on calendar events, a notification is sent to a contact person who can subsequently access the localisation data of the patient. Being able to share this information with multiple caregivers and involved medical personnel, relieves the primary caregiver from some of his responsibilities. The modular nature of the application enables caregivers to adjust the system to their evolving needs and incorporate additional sensory features to monitor progression of the disease (see figure 23).
 
->![image](https://user-images.githubusercontent.com/67425520/210770238-cf2099d9-814b-44e5-bd1d-5e23adaaef09.png)
+>![Picture 23](https://github.com/imec-int/monument-plwd/blob/main/images/image-23.png)
 ***
 _Figure 23: Visual representation of the added values of the MONUMENT remote monitoring prototype compared to existing technology. Integrating multiple functions like location tracking linked with a calendar notification system, involving a broad care circle, and the modular nature, make this prototype unique in its kind. _
 
