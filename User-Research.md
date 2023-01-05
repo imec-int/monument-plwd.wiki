@@ -31,7 +31,7 @@ The state of the art highlighted that the most common problems correspond to fou
 
 During the one-on-one interviews we asked the informal caregivers (n=7) to exemplify how the identified problems interfere with their caring activities and plot the problem on a graph according to the frequency and impact on their lives (see figure 1). The mapping exercise allows us to estimate which solutions would improve the lives of the informal caregiver the most and is worth investing is (need-solution fit).
 
->![Picture 1](/images/image-1.png|test image)
+>![Picture 1](/images/image-1.png)
 ***
 _Figure 1:Graph representing how informal caregivers plot the problems they encounter in terms of frequency and impact.  _ 
 
