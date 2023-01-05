@@ -336,7 +336,7 @@ The calendar feature allows the informal caregiver to schedule an event or an ap
 
 >![Picture 19](https://github.com/imec-int/monument-plwd/blob/main/images/image-19.png)
 ***
-Figure 19: Screenshot from the calendar page providing an overview of the PLWD's planned events (top) and the option to add an event (bottom)
+_Figure 19: Screenshot from the calendar page providing an overview of the PLWD's planned events (top) and the option to add an event (bottom)_
 
 ### 6.	Notification system
 When the PLWD is 10 minutes late for a registered appointment, the informal caregiver and the assigned contact persons receive a text message and an email (see figure 20). The message contains a link to the location page of the web app to check the actual position of the PLWD, the phone number of the PLWD (if available) and the phone numbers of the other contact persons. The web link remains valid until 20 minutes after the end of the appointment. 
@@ -449,7 +449,7 @@ Compared to currently available technologies, our prototype tracks the location 
 
 >![Picture 23](https://github.com/imec-int/monument-plwd/blob/main/images/image-23.png)
 ***
-_Figure 23: Visual representation of the added values of the MONUMENT remote monitoring prototype compared to existing technology. Integrating multiple functions like location tracking linked with a calendar notification system, involving a broad care circle, and the modular nature, make this prototype unique in its kind. _
+_Figure 23: Visual representation of the added values of the MONUMENT remote monitoring prototype compared to existing technology. Integrating multiple functions like location tracking linked with a calendar notification system, involving a broad care circle, and the modular nature, make this prototype unique in its kind._
 
 
 The prototype is available online (https://monument-activity-web-app.azurewebsites.net/). Due to project limitations, we were not able to implement all suggestions gathered from the informal caregivers. Nevertheless, this information might be of particular interest for existing technology providers to improve their services or expand our prototype. To enable that, the code developed during this project using a Kompy Watch can be retrieved on the github open source repository (https://github.com/imec-int/monument-plwd).
