@@ -281,6 +281,101 @@ Montblanc Summit Lite | 800 | yes | yes | 1 | yes | yes | yes | yes | yes
 _Table 1: Overview of smartwatches that can be used as independent location tracker and their functionalities._
 
 
+During one of the study visits presented by HZ University of Applied Sciences in February 2022 an additional system was introduced to the MONUMENT partners, namely [FreeWalker – Moving Safely, Living Independently – AAL Programme (freewalker-aal.eu)](https://www.sciencedirect.com/science/article/pii/S2214782921000828). FreeWalker remains in a research stage, but some elements were made commercially available by SafetyTracer (https://www.safetytracer.eu/). SafetyTracer has several devices – kompy devices (see figure 14) – with similar functionalities and different formfactors which complies with the personalised preferences of PLWD.
+
+>![image](https://user-images.githubusercontent.com/67425520/210752919-a67f69ff-3b10-40be-8898-3523eb5b99b6.png)
+***
+_Figure 14: Overview of available kompy devices and applications. (Source: https://www.safetytracer.eu/de-kompy)_
+
+The functionalities of the SafetyTracer platform were very similar to the requirements identified during the iterations. Therefore, we decided to initially create and test the prototype with the kompy watch. Through minimal changes we could add features such as linking the location to certain calendar events and allowing multiple (temporary) caregivers to receive a notification and (temporary) link to the location of the PLWD. Eventually, integration of any type of device with an open API should allow the informal caregiver and PLWD to use it with a tracking device of their choice. Therefore, the codebase will be made available as open source. 
+
+## Fourth iteration – minimal scope prototype
+
+For the minimal scope prototype, we developed a web application integrating the kompy watch. The web application is available on both a computer and a smartphone. The functioning prototype is based on the wireframes mentioned above and has the following features:
+
+1.	Login/sign-up page 
+2.	Homepage 
+3.	Map with the last known location
+4.	Overview of the care circle
+5.	Calendar
+6.	Notification system via email and text message 
+
+### 1.	Login/sign-up page
+The login/sign-up page indicates what the website can be used for. To use the application, the informal caregiver must first create an account in three steps: add personal information, information about the PLWD, and the setup of the kompy watch (can be skipped) (see figure 15).
+
+>![image](https://user-images.githubusercontent.com/67425520/210753263-52597499-37a7-480b-be09-f9860fdc6249.png)
+***
+_Figure 15: Screenshots from the web application developed for the remote monitoring prototype. After entering the welcoming page (upper image), the informal caregiver must sign up and create an account through 4 consecutive steps (lower images, from left to right)_
+
+### 2.	Homepage
+
+Once the informal caregiver has logged in, they arrive at the homepage. This page gives an overview of the calendar and the care circle. The menu bar at the top, allows the user to navigate between the different features (see figure 16). 
+
+>![image](https://user-images.githubusercontent.com/67425520/210753744-b83c46d2-7318-44fb-9805-979bdd17fb17.png)
+***
+_Figure 16: Screenshot from the web application’s homepage, providing an overview of the care circle and the calendar._
+
+### 3.	Location 
+The location page indicates the current position of the kompy watch using an address stamp. If the location cannot be found, the last known position is displayed with a timestamp (see figure 17). It is important to note that the kompy watch uses a GPS signal, making it more difficult to track locations inside a building, and it can take up to five minutes to detect a GPS signal when going outside. 
+
+>![image](https://user-images.githubusercontent.com/67425520/210753913-60f1623c-24f9-4b73-8882-19bddc3457a6.png)
+***
+_Figure 17: Screenshot from the location page of the web application. The last known position of the PLWD is indicated with a blue dot on a map._
+
+### 4.	Care circle
+The informal caregiver can create a care circle, containing a group of people involved in the care of PLWD (e.g., family members, friends, neighbours) (see figure 18). When someone has been added to the care circle, this person will get an invite to create an account for the web application to get access to the page of the PLWD. The informal caregiver can assign the appropriate access rights for each caregiver, being: 
+* Access to location: always/when assigned as a contact person
+* Access to calendar: never/read/read and edit
+* Access to care circle: never/read/read and edit
+
+>![image](https://user-images.githubusercontent.com/67425520/210754117-ad0b42ad-4d12-414c-b721-61a3055f9569.png)
+***
+_Figure 18: Screenshot from the webapplication providing information about the PLWD's care circle (top) and showing the option to add other informal caregivers or contact persons (bottom) _
+
+### 5.	Calendar
+
+The calendar feature allows the informal caregiver to schedule an event or an appointment for PLWD (see figure 19). When adding a new appointment, a contact person has to be assigned so a notification can be sent in case the PLWD is late. Contact persons can be part of the care circle but also external people like a hairdresser or physiotherapist. 
+
+>![image](https://user-images.githubusercontent.com/67425520/210754626-1677004d-5e92-43e2-9809-f7dd86c6e13b.png)
+***
+Figure 19: Screenshot from the calendar page providing an overview of the PLWD's planned events (top) and the option to add an event (bottom)
+
+### 6.	Notification system
+When the PLWD is 10 minutes late for a registered appointment, the informal caregiver and the assigned contact persons receive a text message and an email (see figure 20). The message contains a link to the location page of the web app to check the actual position of the PLWD, the phone number of the PLWD (if available) and the phone numbers of the other contact persons. The web link remains valid until 20 minutes after the end of the appointment. 
+
+>![image](https://user-images.githubusercontent.com/67425520/210754840-428333b3-342d-4852-a0d6-db96010288be.png)
+***
+_Figure 20: Example of an email notification generated by the web application when the PLWD is late for a scheduled appointment._
+
+### 7.	User interactions
+We organised several user experience (UX) tests with informal carers to validate the requirements and collect input for further improvements. Throughout the UX test we asked the end users to create an account, add someone to the care circle and add a relevant calendar event. During the first round of user testing, the integration with the kompy watch seemed unsuccessful. Therefore, we’ve included a feature to simulate that a PLWD is late for a calendar event to be able to trigger notifications (see figure 21). The figure below (figure 21) shows a visual presentation of this simulation feature.
+
+>![image](https://user-images.githubusercontent.com/67425520/210755008-26c10dfe-4c29-42f3-9b0d-cce24953ca89.png)
+***
+_Figure 21: Screenshot from the web application showing the simulation feature to test the notification system._
+
+Based on the end users' feedback we made the following changes to improve the user interface:
+* A calendar week overview instead of a day overview on the homepage.
+* Possibility to add events without a contact person and location for a complete overview of the week planning, including in-house visits or other recurring events such as a doctor visit at home or cleaning aid. 
+* Feature to add the current location to google maps and start navigation.
+* Possibility to choose whether the primary caregiver receives a notification or not.
+
+After implementation of these requirements, we demonstrated our prototype at the Dementia XL Day at the Odense House in Mechelen to a group of seven informal caregivers. In general, they were enthusiastic about the prototype and indicated that the simplicity of the prototype makes it low-key and accessible for many (elderly) end users. Also, the possibility to add a contact person on site of the appointment is perceived as an advantage towards anticipation. They believe this innovation can save time for the informal caregiver and give the PLWD a better sense of independence. 
+
+Beside those positive aspects there were also some remarks. First, the informal caregivers are worried that PLWD will not wear the watch because of possible shame, stigmatization, and the feeling of being controlled. To accommodate this, they suggest PLWD could receive messages through the watch (e.g., “it's time to leave for your appointment at the Odense house”). Informal caregivers also indicated that adding events to the calendar feels as another task, although they believe this innovation can save time. Lastly, the informal caregivers made us aware that the prototype will be most useful for PLWD stage 4, when the patient has only a moderate cognitive decline. For PLWD with a more advanced stage of dementia, more precautions are often needed to prevent them to go out alone.
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
