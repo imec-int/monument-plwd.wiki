@@ -504,7 +504,14 @@ Children of PLWD often have to juggle between work, the household and care for t
 
 Features | Barriers
 -- | --
-·       Calendar is key (weekly overview)·       Routine tracking – when routine is not followed (e.g., indication of mood or confusion)·       Insights in parameters like sleep, activity, stress, and frustrations·       Personal information on profile page PLWD·       Contact details of care circle and medical personnel like the general practitioner ·       Follow-up on important daily tasks like medication intake·       Inspiration for activities ·       Sharing pictures of activities (e.g., at day-care) | ·       Too much detail on sensor data·       Motivating PLWD to be active in case they have some problems e.g., knee problems, risk of falling, … ·       Reducing personal contact·       Only works with caregivers that are not family
+Calendar is key (weekly overview) | Too much detail on sensor data
+Routine tracking – when routine is not followed (e.g., indication of mood or confusion) | Motivating PLWD to be active in case they have problems e.g. knee problems, risk of falling, ... 
+Insights in parameters like sleep, activity, stress, and frustrations | Reducing personal contact 
+Personal information on profile page PLWD | Only works with caregivers that are not family
+Contact details of care circle and medical personnel like the general practitioner
+Follow-up on important daily tasks like medication intake
+Inspiration for activities
+Sharing pictures of activities (e.g., at day-care) 
 
 
 
@@ -517,9 +524,14 @@ Volunteers are people without professional occupation (anymore) that like to tak
 
 Features | Barriers
 -- | --
-·       Reminder of the expected tasks·       Sharing notes between caregivers and communicating to the next caregiver·       Information on activities: preferred and disliked activities·       Sharing pictures of activities·       Calendar so they can communicate to PLWD what will happen next ·       Instant messaging via platform (e.g., quick update from informal caregiver to volunteer)·       Ticking the box when tasks are finished ·       Interesting information: inspiration for activities and food preferences | ·       Digital illiterate (older or lower educated individuals) ·       Lack of communication skills (using icons instead)·       No smartphone from the official organization, and not allowed to have access to patient data on a private device
-
-
+Reminder of the expected tasks
+Sharing notes between caregivers and communicating to the next caregiver | Digital illiterate (older or lower educated individuals)
+Information on activities: preferred and disliked activities | Lack of communication skills (using icons instead) 
+Sharing pictures of activities | No smartphone from official organization, and not allowed to have access to patient data on private device 
+Calendar so they can communicate to PLWD what will happen next 
+Instant messaging via platform (e.g., quick update from informal caregiver to volunteer)
+Ticking the box when tasks are finished 
+Interesting information: inspiration for activities and food preferences 
 
 _Table 3: Overview of desired features and barriers coupled to a journaling application for voluntary caregivers._
 
@@ -529,7 +541,14 @@ Professional caregivers are self-employed or linked to a specific organisation t
 
 Features | Barriers
 -- | --
-·       Link with personal goals of informal caregiver and PLWD are important (goal-oriented care)·       Only share relevant information (avoid data dump)·       Sharing information per role/type of informal caregiver·       Notification when things change·       Information on routines, food, tasks and task allocation·       Mood board PLWD (personal information, preferences, and triggers)·       Overview of last week: sleep, activity, mood, meals·       Message from previous caregiver | ·       If one person in ecosystem is not online, it will no longer work·       Shy to ask for help·       Old habits are hard to exchange (e.g., WhatsApp group chat)·       No integration: interoperability with existing system is needed·       Unstructured information (e.g., free text)·       Have their own system for communication amongst professionals·       Digital illiterates (learn new programs and tools) ·       No added value when information sharing is amongst professional caregivers
+Link with personal goals of informal caregiver and PLWD are important (goal-oriented care) | If one person in ecosystem is not online, it will no longer work
+Only share relevant information (avoid data dump) | Shy to ask for help
+Sharing information per role/type of informal caregiver | Old habits are hard to change (e.g. Whatsapp or group chat)
+Notification when things change | No integration interoperability with existing system is needed 
+Information on routines, food, tasks and task allocation | Unstructured information (e.g. free text) 
+Mood board PLWD (personal information, preferences, and triggers) | Have their own system for communication amongst professionals 
+Overview of last week: sleep, activity, mood, meals | Digital illiterates (learn new program and tools)
+Message from previous caregiver | No added value when information sharing is amongst professional caregivers
 
 
 _Table 4: Overview of desired features and barriers coupled to a journaling application for professional caregivers._
@@ -544,7 +563,13 @@ When PLWD require (constant) support for their daily tasks or can no longer stay
 
 Features | Barriers
 -- | --
-·       Structure is number one priority ·       Need a quick patient update: returned from hospital, has fever, problems swallowing, etc. ·       Sharing information with the family: good day, activities, what went wrong, etc.·       Show that we improve quality of life for PLWD·       Involvement of PLWD·       Insights in sleep (determining factor)·       Follow-up on tasks and whether they are performed (e.g., medication intake, toileting) or need a redo | ·       Old habits are hard to exchange (e.g., paper files)
+Structure is number one priority | Old habits are hard to exchange (e.g., paper files)
+Need a quick patient update: returned from hospital, has fever, problems swallowing, etc. 
+Sharing information with the family: good day, activities, what went wrong, etc.
+Show that we improve quality of life for PLWD
+Involvement of PLWD
+Insights in sleep (determining factor)
+Follow-up on tasks and whether they are performed (e.g., medication intake, toileting) or need a redo 
 
 
 
@@ -586,11 +611,11 @@ _Figure A6: Figure summarizing the main advantages of journaling indicated by in
 ***
 _Figure A7: Figure summarizing the challenges associated with a journaling task as perceived by informal caregivers._
 
->![Picture A8](https://github.com/imec-int/monument-plwd/blob/main/images/image-A8.png)
+>![Picture A8](https://github.com/imec-int/monument-plwd/blob/main/images/image-A8.jpg)
 ***
 _Figure A8: Mock-up of a remote monitoring platform created by family caregivers._ 
 
->![Picture A8](https://github.com/imec-int/monument-plwd/blob/main/images/image-A8.png)
+>![Picture A8](https://github.com/imec-int/monument-plwd/blob/main/images/image-A8.jpg)
 ***
 _Figure A9: Mock-up of a remote monitoring platform created by voluntary caregivers._ 
 
