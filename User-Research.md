@@ -3837,10 +3837,1167 @@ cmVscy9kcmF3aW5nMS54bWwucmVsc1BLBQYAAAAABQAFAGcBAAC4EAAAAAA=
 " fillcolor="#4472c4 [3204]" strokecolor="#1f3763 [1604]" strokeweight="1pt" style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none; position: absolute; margin-left: 1in; margin-top: 188.15pt; width: 443.2pt; height: 253.45pt; z-index: -251657216; visibility: visible;"><v:stroke joinstyle="miter"><v:textbox>
 
 Scenario prototype testing Josephine is 58 years old and was diagnosed with Young Onset Dementia two years ago. Her husband Dany (59) and their daughter Sophy (25) take on the caregiving tasks, but Dany is the primary caregiver. Since last year, Josephine has a hard time going out by herself as she got lost the last time she went to the Odense house on her own. Because Dany doesn't have a lot of time for himself, and needs to join Josephine to every appointment, he feels tired and emotional. Therefore, he decides to use a web application including a calendar, coupled to a smartwatch that can track Francine’s location. Dany creates an account on the web application and adds their daughter to the care circle. Thereafter, he adds an appointment at the Odense house at 16:00 to the calendar and adds Justine – an employee of the Odense house – as a contact person. He makes Josephine wear the watch and she leaves the house to go to the Odense house. Along the way she starts wandering without realizing she is heading the wrong direction. At 16:10 Dany and Justine get a text message telling them that Josephine is late for the appointment and they can acces her live location via the link they received with the notification. Dany and Justine call each other and discuss who will look for Josphine.
---
+
+Scenario: 
+_Josephine is 58 years old and was diagnosed with Young Onset Dementia two years ago. Her husband Dany (59) and her daughter Sophy (25) take on the caregiving tasks, but Dany is the primary caregiver. _
+_Since last year, Josephine has a hard time going out by herself as she got lost the last time she went to the Odense House on her own. Because Dany doesn't have a lot of time for himself, and needs to join Josephine to every appointment, he feels tired and emotional. Therefore, he decides to use a web application, including a calendar, coupled to a smartwatch that can track  Josephine's location. _
+_Dany creates an account on the web application and adds their daughter to the care circle. _
+_Thereafter, he adds an appointment at the Odense House at 16:00 to the calendar and adds Justine - an employee of the Odense House - as a contact person. He makes Josephine wear the watch and she leaves the house to go to the Odense House. Along the way she starts wandering without realizing she is heading the wrong direction. AT 16:10 Dany and Justine get a text message telling them that Josephine is late for the appointment and they can access her live location via the link they received with the notification. Dany and Justine call each other and discuss who will look for Josephine. _
+
+The primary caregiver took the role as caregiver. The Odense house contact and the PLWD were played by two employees of the Odense House in Mechelen. We decided not to include the PLWD at this stage of the testing for safety reasons and to avoid panic or confusion the role play might cause.
+
+>![image](https://user-images.githubusercontent.com/67425520/210768415-7f7dd0fc-7be8-4cf3-afc6-08aaf6eb6e58.jpeg)
+***
+_Figure 22: Picture taken during the role play testing the remote monitoring prototype_
+
+The role play (see figure 22) revealed that the user experience of the application could be improved, especially for elderly people. The detected flaws are categorized and explained below.
 
 
-</v:textbox><w:wrap type="tight" anchorx="page"></w:wrap></v:stroke></v:roundrect></html>
+### Information and communication
+Labels in the applications should be more intuitive with a clear call to action. 
+For example: 
+* When adding an event to the calendar, it was not clear that the “start time” and “end time” referred to the start and end of the appointment and not the departure and arrival time.
+* When adding another contact persons to the event they forgot to also  add themselves as a contact person if they would like to receive a notification.
+* End users interpreted the term “care circle” as a team of professional health care workers like the nurse, general practitioner, or physio therapist.
+
+### User flow and actions
+The required actions are not always applicable or relevant.
+For example: 
+* An e-mail address is mandatory for the contact person, but the primary informal carers do not know all the email addresses.  
+* When adding an appointment, the application requires extra information such as the address. To reduce the number of steps in the application, it would be convenient to have an auto-fill feature for recurring appointments.
+* When you go to the Odense house, there is often no specific start or end time. Therefore, it would be more relevant to use “time of departure” and “time of arrival” instead. 
+* To anticipate that PLWD forget their appointment, the end users recommended they should receive a notification on the watch as a reminder. 
+
+### The daily life context
+* Smartphones generate notifications all the time, risking the informal caregiver misses an important notification about the PLWD. Therefore, the messages sent by the application should raise a sense of urgency (for example through repetitive messaging). 
+* Linked to that, a contact person isn’t informed when they are added to a certain calendar event, making them unaware of a potential (urgent) notification. Moreover, chances are that the contact person is not available due to work which implies they would not be able to act upon the message. Therefore, the informal carer and contact person should have a clear set of rules amongst each other on how to use the application. 
+* Confusion arose when the PLWD got lost:  the informal caregiver thought it was obvious that the contact person in the Odense house would search for the PLWD, whereas the contact person in the Odense house indicated that it is not always possible for them to leave their job. The contact person at the Odense house stressed out that expectation management to the informal caregiver is crucial.  
+* Some end users have doubts about the willingness or practical barriers to contribute to this initiative by a doctor, dentist, physio therapist, hairdresser, or butcher. Only the Odense house, visiting family and friends, and maybe a physio therapist were considered most useful.  
+* Finding the PLWD appeared challenging as the exact position constantly changes when wandering. The notification included two links: one link to the current position and another link to google maps to navigate to the PLWD’s location. The contact person preferred the link to google maps including the navigation but google maps does not synchronize with the actual position. It would also be useful for the contact person to know how the PLWD moving (by bicycle or on foot) to anticipate how fast the location changes. 
+* The text in the notification was too long to read.
+* The link to the current location in the notification is only accessible for 20 minutes after the end of the event. In reality, it can take up to 4 hours before a PLWD is found.
+* The geofence is too large (150m). A PLWD can still get lost within those 150m. 
+
+
+Based on the above feedback we implemented the following quick wins as an iteration for the next user test:
+* Change the colour of the “add event” button so it is easily noticed
+* Adding an event by clicking the calendar frame
+* Rename “start time” and “end time” to “start of the appointment” and “end of the appointment” respectively
+* Person who adds an event is by default selected as a contact person
+* Only one link in the notification: link to the current location
+* Remove last names in notification to make text shorter
+* Rename “see on google maps” button on the location page of the application to “navigate to this location via google maps”
+* Extend access to location link from 20 minutes to 4 hours after the start of the calendar event 
+* Decrease the geofence from 150m to 50m 
+
+
+## Sixth iteration – prototype testing 2.0
+
+After implementing the above-mentioned improvements, we performed a second role play with another informal caregiver, using the same scenario. The following additional feedback was gathered:
+
+### Information and communication
+Labels in the applications should be more intuitive with a clear call to action. 
+For example:
+* The informal caregiver forgot to add an address when adding the event to the Odense house. He assumed that filling in the field “title” would be enough to trigger notifications in case the PLWD is late for the appointment.
+* It was not clear for the informal caregiver who should be added as a contact person to an event because he did not see the tooltip with the explanation what a contact person is.
+* The informal caregiver was not sure whether the other contact person had also received a message, and therefore didn’t know whether the contact person could actually find the PLWD
+* Both the informal caregiver and the contact person didn’t realize that the phone number of each of them was mentioned in the notification. They looked up the phone number of each other in their phone.
+* It’s confusing for end users that you can navigate to the location via google maps, but that you have to keep going back to the location page and use the new updated location to navigate to the updated location.  
+
+This time a female PLWD was included to test the kompy watch for an hour. The kompy watch felt very comfortable to wear and the feature that monitors the number of steps is a motivator to wear the watch throughout the day. But in her opinion, women would prefer to wear their own, more elegant watch and carry the kompy watch in their handbag instead.
+
+Based on the two scenario tests we decided to implement additional improvements: 
+* An autocomplete input to reuse previously added appointments 
+* Immediately ask for the destination address when a calendar event is added
+* Rename “contact person” field as “Who should get a notification when (name PLWD) is late for the appointment?”
+
+# Conclusions MONUMENT remote monitoring prototype
+
+Informal caregivers are pivotal figures in the primary care of people with dementia. They do the housekeeping, guide PLWD with their daily actions, take precautions to ensure safety, but support is lacking which reduces their resilience. Although technological innovations exist to assist caregivers in their work, one technology does not fit all needs. Moreover, as the dementia evolves over time, so do the responsibilities of the caregiver. From our user research we identified the need to integrate multiple applications on a central platform. We’ve started from existing technology to track the location of PLWD and coupled other functions found useful for caregivers, like a calendar feature and the option to share information with the care circle. A partnership was established with SafetyTracer to integrate their tracking service (open API) with an agenda and information sharing system. Throughout this project, the concept and prototype were modified multiple times based on iterative feedback from the informal caregivers. As a result, the remote monitoring prototype provides insight in the PLWD’s whereabouts, adapted to the caregivers’ needs, which leads to increased (mental) health and resilience of the caregiver.
+ 
+Compared to currently available technologies, our prototype tracks the location of PLWD taking into their independence and privacy. Only when the location deviates from what was expected based on calendar events, a notification is sent to a contact person who can subsequently access the localisation data of the patient. Being able to share this information with multiple caregivers and involved medical personnel, relieves the primary caregiver from some of his responsibilities. The modular nature of the application enables caregivers to adjust the system to their evolving needs and incorporate additional sensory features to monitor progression of the disease (see figure 23).
+
+>![image](https://user-images.githubusercontent.com/67425520/210770238-cf2099d9-814b-44e5-bd1d-5e23adaaef09.png)
+***
+_Figure 23: Visual representation of the added values of the MONUMENT remote monitoring prototype compared to existing technology. Integrating multiple functions like location tracking linked with a calendar notification system, involving a broad care circle, and the modular nature, make this prototype unique in its kind. _
+
+
+The prototype is available online (https://monument-activity-web-app.azurewebsites.net/). Due to project limitations, we were not able to implement all suggestions gathered from the informal caregivers. Nevertheless, this information might be of particular interest for existing technology providers to improve their services or expand our prototype. To enable that, the code developed during this project using a Kompy Watch can be retrieved on the github open source repository (https://github.com/imec-int/monument-plwd).
+
+## List of additional requirements
+The additional feedback received from informal caregivers is summarized here as a list of requirements that could improve the existing remote monitoring prototype. 
+
+### Instructions
+* Add an explanation on the care circle page that explains what is meant by care circle
+* Add an instruction on the location page that you need to update the live location in google maps every time you want to navigate to the last known location.
+* Add a picture of the kompy watch and where to find IMEI nr during the setup of the Kompy watch
+
+### User Flow
+* Make filling in an email address of a contact person not mandatory
+* Show the telephone number of the other contact persons before the telephone number of the PLWD in the notification.
+* Add a repeat feature to repeat a calendar event every day/week/month
+* Use “time of departure” and “time of arrival” instead of “start of appointment” and “end of appointment”. Let “time of departure” trigger a notification on the smartwatch to remind the PLWD that they should leave for the appointment.
+* As a contact person, I want to receive an invitation to be a contact person for a certain calendar event, and be able to reject this invitation
+
+### User experience 
+* Replace "add new contact person" button to bottom of table of contact persons when adding a calendar event.
+* Make the icon for adding a new affiliation while adding a contact person/care circle member more visible.
+* Improve the UI to make it more user friendly for people who are not used using technology:
+* * simplifying terms as “sign up” to “create an account” and “add an avatar” to “upload a profile picture”
+* * adding a zoom in and zoom out button to the location map so you don’t have to use the trackpad
+* * avoid using tooltips but explain terms like “contact person” and “care circle member” immediately in the screen
+
+
+# Future perspectives - extended remote monitoring prototype 
+
+In this project, a prototype was designed based on the minimal scope to track the location of PLWD, linked with a calendar feature and the ability to add other informal caregivers as contact persons when the PLDW shows abnormal behaviour. Because of the modular nature of the application, the scope can easily be extended with additional functionalities.
+
+## Sleep tracking
+Sundowning – increased confusion and restlessness occurring in the late afternoon or evening – mostly affects people in the mid to later stages of dementia and is closely linked with sleep deprivation. It is uncertain whether a lack of sleep is a result of dementia, or it leads to worsened dementia symptoms, but it can be an indication of potential wandering . As such, tracking sleep combined with integrated algorithms (e.g., predicting wandering, falling or even hallucinations) might prevent PLWD from wandering and getting lost.
+
+## Journaling for an adaptive care circle
+As the disease evolves, the informal caregiver becomes more reliant on secondary caregivers such as friends, family, or professionals to share the caring responsibilities. Different caregivers execute the tasks intermittently, which requires efficient transfer of information and communication within the care circle. Passing relevant information can happen in person (when appropriate) or using digital communication channels like a WhatsApp (group) chat. Especially for quick updates on daily activities, medication intake, evolutions or doctors’ visits, a communication platform plays a crucial role.  Secondary caregivers are in demand to receive more information because they are only involved a limited amount of time and lack the overview. Sharing all information however can overload the primary caregiver with documenting duty. Most informal caregivers indicate they keep mental notes or use pen and paper and post-it notes for planning care tasks, writing down concerns and symptoms. Communication with other caregivers is therefore often limited and inefficient. Some use a WhatsApp group, but better digital tools exist to support the care circle with journaling and tasks allocation. Digital journaling tools keep track of everyday caregiving routines and tasks can easily be redefined and shared with the care circle, lowering the workload of the primary caregiver, and providing daily structure. These tools could help to reduce the stress of (primary) caregivers and improve accuracy of important health information (e.g., detailed symptom tracking, changing patterns). 
+
+Caregivers feel more dedicated to report if an appropriate tool is available. Here we provide a non-exhaustive list of some journaling tools existing today: 
+* Mantelzorger app: https://mantelzorger.app/?gclid=Cj0KCQiAm5ycBhCXARIsAPldzoXFolORcxHHACjIpUVx-Er6j9nX04MpCu1t7aQF7YzGZftbsignSEQaAj1-EALw_wcB 
+* ShareCare: https://www.sharecare.com/
+* Caren: https://www.carenzorgt.nl/
+* Quli: https://www.quli.nl/ 
+* Nettie regel app: https://nettie.nu/
+
+
+From the interviews with the informal caregivers, it became clear journaling tools should focus on information sharing regarding routines. For someone with an impaired memory, routines are vital to prevent PLWD from getting lost. Therefore, a calendar open to the whole care circle should acts as a core element in journaling. Features like a shared reminder and a scheduling assistant to log daily activities, appointments, or the week menu, will contribute to daily structure and communication. A structured support grants primary caregivers remote control and it helps PLWD to remember the daily schedule. Below we discuss the possible features of a journaling platform based on the interviews with different types of caregivers.
+
+### Family caregiver
+
+Children of PLWD often have to juggle between work, the household and care for their parent with dementia. A journaling platform would give them with a quick overview their parent is doing well and could inspire them to choose appropriate activities in their caring time. Family caregivers indicated that access to a weekly calendar is a crucial requirement when scheduling their care activities. Table 2 provides a summary of desired features for family carers and their concerns about a journaling app (see appendix A, figure A7 for the mock-up design).  
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
+xmlns="http://www.w3.org/TR/REC-html40"><head><style class="WebKit-mso-list-quirks-style">
+<!--
+/* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-parent:"";
+	margin:0cm;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-ansi-language:EN-GB;}
+p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
+	{mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	mso-add-space:auto;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphCxSpFirst
+	{mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-type:export-only;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	mso-add-space:auto;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagraphCxSpMiddle
+	{mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-type:export-only;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	mso-add-space:auto;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxSpLast
+	{mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-type:export-only;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	mso-add-space:auto;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	mso-default-props:yes;
+	font-family:"Calibri",sans-serif;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:Arial;
+	mso-bidi-theme-font:minor-bidi;
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+@page WordSection1
+	{size:612.0pt 792.0pt;
+	margin:72.0pt 72.0pt 72.0pt 72.0pt;
+	mso-header-margin:36.0pt;
+	mso-footer-margin:36.0pt;
+	mso-paper-source:0;}
+div.WordSection1
+	{page:WordSection1;}
+ /* List Definitions */
+ @list l0
+	{mso-list-id:546376180;
+	mso-list-type:hybrid;
+	mso-list-template-ids:-1591688550 134807553 134807555 134807557 134807553 134807555 134807557 134807553 134807555 134807557;}
+@list l0:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l0:level2
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l0:level3
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l0:level4
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l0:level5
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l0:level6
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l0:level7
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l0:level8
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l0:level9
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+
+-->
+</style></head>
+
+Features | Barriers
+-- | --
+·       Calendar is key (weekly overview)·       Routine tracking – when routine is not followed (e.g., indication of mood or confusion)·       Insights in parameters like sleep, activity, stress, and frustrations·       Personal information on profile page PLWD·       Contact details of care circle and medical personnel like the general practitioner ·       Follow-up on important daily tasks like medication intake·       Inspiration for activities ·       Sharing pictures of activities (e.g., at day-care) | ·       Too much detail on sensor data·       Motivating PLWD to be active in case they have some problems e.g., knee problems, risk of falling, … ·       Reducing personal contact·       Only works with caregivers that are not family
+
+</html>
+
+_Table 2: Overview of desired features and barriers coupled to a journaling application for family caregivers._
+
+
+### Voluntary caregiver
+
+Volunteers are people without professional occupation (anymore) that like to take on voluntary tasks that benefit society. Official organizations arrange and assign the tasks to the available volunteers who are paid a minimal fee for their engagement. The time that volunteers spend with PLWD is very ad hoc, making information sharing and a clear task distribution essential. Table 3 provides a summary of desired features for voluntary carers and their concerns about a journaling app (see appendix A, figure A8 for the mock-up design).  
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
+xmlns="http://www.w3.org/TR/REC-html40"><head><style class="WebKit-mso-list-quirks-style">
+<!--
+/* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-parent:"";
+	margin:0cm;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-ansi-language:EN-GB;}
+p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
+	{mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	mso-add-space:auto;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphCxSpFirst
+	{mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-type:export-only;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	mso-add-space:auto;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagraphCxSpMiddle
+	{mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-type:export-only;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	mso-add-space:auto;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxSpLast
+	{mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-type:export-only;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	mso-add-space:auto;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	mso-default-props:yes;
+	font-family:"Calibri",sans-serif;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:Arial;
+	mso-bidi-theme-font:minor-bidi;
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+@page WordSection1
+	{size:612.0pt 792.0pt;
+	margin:72.0pt 72.0pt 72.0pt 72.0pt;
+	mso-header-margin:36.0pt;
+	mso-footer-margin:36.0pt;
+	mso-paper-source:0;}
+div.WordSection1
+	{page:WordSection1;}
+ /* List Definitions */
+ @list l0
+	{mso-list-id:1589386656;
+	mso-list-type:hybrid;
+	mso-list-template-ids:-790579080 134807553 134807555 134807557 134807553 134807555 134807557 134807553 134807555 134807557;}
+@list l0:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l0:level2
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l0:level3
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l0:level4
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l0:level5
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l0:level6
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l0:level7
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l0:level8
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l0:level9
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+
+-->
+</style></head>
+
+Features | Barriers
+-- | --
+·       Reminder of the expected tasks·       Sharing notes between caregivers and communicating to the next caregiver·       Information on activities: preferred and disliked activities·       Sharing pictures of activities·       Calendar so they can communicate to PLWD what will happen next ·       Instant messaging via platform (e.g., quick update from informal caregiver to volunteer)·       Ticking the box when tasks are finished ·       Interesting information: inspiration for activities and food preferences | ·       Digital illiterate (older or lower educated individuals) ·       Lack of communication skills (using icons instead)·       No smartphone from the official organization, and not allowed to have access to patient data on a private device
+
+</html>
+
+_Table 3: Overview of desired features and barriers coupled to a journaling application for voluntary caregivers._
+
+### Professional caregiver
+
+Professional caregivers are self-employed or linked to a specific organisation that provides them with the tools to care for the PLWD at the house of the PLWD. They often help the PLWD in their daily tasks such as toileting or eating. The professional carers are often responsible for multiple patients and work intermittently with other professional carers to provide continuous care throughout the day. Therefore, the journaling application should provide them easy access to personal information, contact details care circle and calendar events (see figure 24). Table 4 provides a more elaborate summary of desired features for professional carers and their concerns about a journaling app. 
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
+xmlns="http://www.w3.org/TR/REC-html40"><head><style class="WebKit-mso-list-quirks-style">
+<!--
+/* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-parent:"";
+	margin:0cm;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-ansi-language:EN-GB;}
+p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
+	{mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	mso-add-space:auto;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphCxSpFirst
+	{mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-type:export-only;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	mso-add-space:auto;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagraphCxSpMiddle
+	{mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-type:export-only;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	mso-add-space:auto;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxSpLast
+	{mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-type:export-only;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	mso-add-space:auto;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	mso-default-props:yes;
+	font-family:"Calibri",sans-serif;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:Arial;
+	mso-bidi-theme-font:minor-bidi;
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+@page WordSection1
+	{size:612.0pt 792.0pt;
+	margin:72.0pt 72.0pt 72.0pt 72.0pt;
+	mso-header-margin:36.0pt;
+	mso-footer-margin:36.0pt;
+	mso-paper-source:0;}
+div.WordSection1
+	{page:WordSection1;}
+ /* List Definitions */
+ @list l0
+	{mso-list-id:288127171;
+	mso-list-type:hybrid;
+	mso-list-template-ids:83124760 134807553 134807555 134807557 134807553 134807555 134807557 134807553 134807555 134807557;}
+@list l0:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l0:level2
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l0:level3
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l0:level4
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l0:level5
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l0:level6
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l0:level7
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l0:level8
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l0:level9
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l1
+	{mso-list-id:432940650;
+	mso-list-type:hybrid;
+	mso-list-template-ids:-817625216 134807553 134807555 134807557 134807553 134807555 134807557 134807553 134807555 134807557;}
+@list l1:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l1:level2
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l1:level3
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l1:level4
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l1:level5
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l1:level6
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l1:level7
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l1:level8
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l1:level9
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l2
+	{mso-list-id:489293725;
+	mso-list-type:hybrid;
+	mso-list-template-ids:1559516070 134807553 134807555 134807557 134807553 134807555 134807557 134807553 134807555 134807557;}
+@list l2:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l2:level2
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l2:level3
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l2:level4
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l2:level5
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l2:level6
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l2:level7
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l2:level8
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l2:level9
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l3
+	{mso-list-id:1528106071;
+	mso-list-type:hybrid;
+	mso-list-template-ids:1000011768 134807553 134807555 134807557 134807553 134807555 134807557 134807553 134807555 134807557;}
+@list l3:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l3:level2
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l3:level3
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l3:level4
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l3:level5
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l3:level6
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l3:level7
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l3:level8
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l3:level9
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+
+-->
+</style></head>
+
+Features | Barriers
+-- | --
+·       Link with personal goals of informal caregiver and PLWD are important (goal-oriented care)·       Only share relevant information (avoid data dump)·       Sharing information per role/type of informal caregiver·       Notification when things change·       Information on routines, food, tasks and task allocation·       Mood board PLWD (personal information, preferences, and triggers)·       Overview of last week: sleep, activity, mood, meals·       Message from previous caregiver | ·       If one person in ecosystem is not online, it will no longer work·       Shy to ask for help·       Old habits are hard to exchange (e.g., WhatsApp group chat)·       No integration: interoperability with existing system is needed·       Unstructured information (e.g., free text)·       Have their own system for communication amongst professionals·       Digital illiterates (learn new programs and tools) ·       No added value when information sharing is amongst professional caregivers
+
+</html>
+
+_Table 4: Overview of desired features and barriers coupled to a journaling application for professional caregivers._
+
+>![image](https://user-images.githubusercontent.com/67425520/210773619-138af964-7631-4bfc-b633-1ae8198ad382.png)
+***
+_Figure 24: Example of mock-up made by professional caregivers_
+
+### Day care caregivers
+
+When PLWD require (constant) support for their daily tasks or can no longer stay at home alone, usually in the later stages of dementia, they can go to day care. Day care employs a mix of volunteers and personnel to entertain and care for multiple PLWD. For that reason, structural support is the most important for efficient organization of day care. Table 5 provides a summary of desired features for day care caregivers and their concerns about a journaling app.
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
+xmlns="http://www.w3.org/TR/REC-html40"><head><style class="WebKit-mso-list-quirks-style">
+<!--
+/* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-parent:"";
+	margin:0cm;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-ansi-language:EN-GB;}
+p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
+	{mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	mso-add-space:auto;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphCxSpFirst
+	{mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-type:export-only;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	mso-add-space:auto;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagraphCxSpMiddle
+	{mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-type:export-only;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	mso-add-space:auto;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxSpLast
+	{mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-type:export-only;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	mso-add-space:auto;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	mso-default-props:yes;
+	font-family:"Calibri",sans-serif;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:Arial;
+	mso-bidi-theme-font:minor-bidi;
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+@page WordSection1
+	{size:612.0pt 792.0pt;
+	margin:72.0pt 72.0pt 72.0pt 72.0pt;
+	mso-header-margin:36.0pt;
+	mso-footer-margin:36.0pt;
+	mso-paper-source:0;}
+div.WordSection1
+	{page:WordSection1;}
+ /* List Definitions */
+ @list l0
+	{mso-list-id:123624501;
+	mso-list-type:hybrid;
+	mso-list-template-ids:1939882696 134807553 134807555 134807557 134807553 134807555 134807557 134807553 134807555 134807557;}
+@list l0:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l0:level2
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l0:level3
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l0:level4
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l0:level5
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l0:level6
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l0:level7
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l0:level8
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l0:level9
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l1
+	{mso-list-id:489293725;
+	mso-list-type:hybrid;
+	mso-list-template-ids:1559516070 134807553 134807555 134807557 134807553 134807555 134807557 134807553 134807555 134807557;}
+@list l1:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l1:level2
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l1:level3
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l1:level4
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l1:level5
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l1:level6
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l1:level7
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l1:level8
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l1:level9
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+
+-->
+</style></head>
+
+Features | Barriers
+-- | --
+·       Structure is number one priority ·       Need a quick patient update: returned from hospital, has fever, problems swallowing, etc. ·       Sharing information with the family: good day, activities, what went wrong, etc.·       Show that we improve quality of life for PLWD·       Involvement of PLWD·       Insights in sleep (determining factor)·       Follow-up on tasks and whether they are performed (e.g., medication intake, toileting) or need a redo | ·       Old habits are hard to exchange (e.g., paper files)
+
+</html>
+
+_Table 5: Overview of desired features and barriers coupled to a journaling application for day care caregivers._
+
+In summary, the prototype developed in this work package provides structural and professional support for informal caregivers of people living with dementia. The modular nature of the application permits the caregivers to integrate suitable technology fitting their needs and adjusted to the disabilities of the PLWD. The prototype can evolve along with the disease progression, making it a sustainable support solution for informal caregivers. With this prototype, we hope to increase the resilience of the informal caregivers, allowing PLWD to live at home longer.
+
+
+# Addendum
+
+## Appendix A
+
+
+
+
+
+
+
+
+
+
+
 
 
 
