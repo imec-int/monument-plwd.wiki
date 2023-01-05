@@ -508,7 +508,7 @@ Features | Barriers
 -- | --
 ·       Calendar is key (weekly overview)·       Routine tracking – when routine is not followed (e.g., indication of mood or confusion)·       Insights in parameters like sleep, activity, stress, and frustrations·       Personal information on profile page PLWD·       Contact details of care circle and medical personnel like the general practitioner ·       Follow-up on important daily tasks like medication intake·       Inspiration for activities ·       Sharing pictures of activities (e.g., at day-care) | ·       Too much detail on sensor data·       Motivating PLWD to be active in case they have some problems e.g., knee problems, risk of falling, … ·       Reducing personal contact·       Only works with caregivers that are not family
 
-</html>
+
 
 _Table 2: Overview of desired features and barriers coupled to a journaling application for family caregivers._
 
@@ -521,7 +521,7 @@ Features | Barriers
 -- | --
 ·       Reminder of the expected tasks·       Sharing notes between caregivers and communicating to the next caregiver·       Information on activities: preferred and disliked activities·       Sharing pictures of activities·       Calendar so they can communicate to PLWD what will happen next ·       Instant messaging via platform (e.g., quick update from informal caregiver to volunteer)·       Ticking the box when tasks are finished ·       Interesting information: inspiration for activities and food preferences | ·       Digital illiterate (older or lower educated individuals) ·       Lack of communication skills (using icons instead)·       No smartphone from the official organization, and not allowed to have access to patient data on a private device
 
-</html>
+
 
 _Table 3: Overview of desired features and barriers coupled to a journaling application for voluntary caregivers._
 
@@ -533,11 +533,10 @@ Features | Barriers
 -- | --
 ·       Link with personal goals of informal caregiver and PLWD are important (goal-oriented care)·       Only share relevant information (avoid data dump)·       Sharing information per role/type of informal caregiver·       Notification when things change·       Information on routines, food, tasks and task allocation·       Mood board PLWD (personal information, preferences, and triggers)·       Overview of last week: sleep, activity, mood, meals·       Message from previous caregiver | ·       If one person in ecosystem is not online, it will no longer work·       Shy to ask for help·       Old habits are hard to exchange (e.g., WhatsApp group chat)·       No integration: interoperability with existing system is needed·       Unstructured information (e.g., free text)·       Have their own system for communication amongst professionals·       Digital illiterates (learn new programs and tools) ·       No added value when information sharing is amongst professional caregivers
 
-</html>
 
 _Table 4: Overview of desired features and barriers coupled to a journaling application for professional caregivers._
 
->![image](https://user-images.githubusercontent.com/67425520/210773619-138af964-7631-4bfc-b633-1ae8198ad382.png)
+>![Picture 24](https://github.com/imec-int/monument-plwd/blob/main/images/image-24.png)
 ***
 _Figure 24: Example of mock-up made by professional caregivers_
 
@@ -545,251 +544,11 @@ _Figure 24: Example of mock-up made by professional caregivers_
 
 When PLWD require (constant) support for their daily tasks or can no longer stay at home alone, usually in the later stages of dementia, they can go to day care. Day care employs a mix of volunteers and personnel to entertain and care for multiple PLWD. For that reason, structural support is the most important for efficient organization of day care. Table 5 provides a summary of desired features for day care caregivers and their concerns about a journaling app.
 
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:w="urn:schemas-microsoft-com:office:word"
-xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
-xmlns="http://www.w3.org/TR/REC-html40"><head><style class="WebKit-mso-list-quirks-style">
-<!--
-/* Style Definitions */
- p.MsoNormal, li.MsoNormal, div.MsoNormal
-	{mso-style-unhide:no;
-	mso-style-qformat:yes;
-	mso-style-parent:"";
-	margin:0cm;
-	mso-pagination:widow-orphan;
-	font-size:12.0pt;
-	font-family:"Times New Roman",serif;
-	mso-fareast-font-family:"Times New Roman";
-	mso-ansi-language:EN-GB;}
-p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
-	{mso-style-priority:34;
-	mso-style-unhide:no;
-	mso-style-qformat:yes;
-	margin-top:0cm;
-	margin-right:0cm;
-	margin-bottom:0cm;
-	margin-left:36.0pt;
-	mso-add-space:auto;
-	mso-pagination:widow-orphan;
-	font-size:12.0pt;
-	font-family:"Times New Roman",serif;
-	mso-fareast-font-family:"Times New Roman";
-	mso-ansi-language:EN-GB;
-	mso-fareast-language:EN-US;}
-p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphCxSpFirst
-	{mso-style-priority:34;
-	mso-style-unhide:no;
-	mso-style-qformat:yes;
-	mso-style-type:export-only;
-	margin-top:0cm;
-	margin-right:0cm;
-	margin-bottom:0cm;
-	margin-left:36.0pt;
-	mso-add-space:auto;
-	mso-pagination:widow-orphan;
-	font-size:12.0pt;
-	font-family:"Times New Roman",serif;
-	mso-fareast-font-family:"Times New Roman";
-	mso-ansi-language:EN-GB;
-	mso-fareast-language:EN-US;}
-p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagraphCxSpMiddle
-	{mso-style-priority:34;
-	mso-style-unhide:no;
-	mso-style-qformat:yes;
-	mso-style-type:export-only;
-	margin-top:0cm;
-	margin-right:0cm;
-	margin-bottom:0cm;
-	margin-left:36.0pt;
-	mso-add-space:auto;
-	mso-pagination:widow-orphan;
-	font-size:12.0pt;
-	font-family:"Times New Roman",serif;
-	mso-fareast-font-family:"Times New Roman";
-	mso-ansi-language:EN-GB;
-	mso-fareast-language:EN-US;}
-p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxSpLast
-	{mso-style-priority:34;
-	mso-style-unhide:no;
-	mso-style-qformat:yes;
-	mso-style-type:export-only;
-	margin-top:0cm;
-	margin-right:0cm;
-	margin-bottom:0cm;
-	margin-left:36.0pt;
-	mso-add-space:auto;
-	mso-pagination:widow-orphan;
-	font-size:12.0pt;
-	font-family:"Times New Roman",serif;
-	mso-fareast-font-family:"Times New Roman";
-	mso-ansi-language:EN-GB;
-	mso-fareast-language:EN-US;}
-.MsoChpDefault
-	{mso-style-type:export-only;
-	mso-default-props:yes;
-	font-family:"Calibri",sans-serif;
-	mso-ascii-font-family:Calibri;
-	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:Calibri;
-	mso-fareast-theme-font:minor-latin;
-	mso-hansi-font-family:Calibri;
-	mso-hansi-theme-font:minor-latin;
-	mso-bidi-font-family:Arial;
-	mso-bidi-theme-font:minor-bidi;
-	mso-ansi-language:EN-GB;
-	mso-fareast-language:EN-US;}
-@page WordSection1
-	{size:612.0pt 792.0pt;
-	margin:72.0pt 72.0pt 72.0pt 72.0pt;
-	mso-header-margin:36.0pt;
-	mso-footer-margin:36.0pt;
-	mso-paper-source:0;}
-div.WordSection1
-	{page:WordSection1;}
- /* List Definitions */
- @list l0
-	{mso-list-id:123624501;
-	mso-list-type:hybrid;
-	mso-list-template-ids:1939882696 134807553 134807555 134807557 134807553 134807555 134807557 134807553 134807555 134807557;}
-@list l0:level1
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Symbol;}
-@list l0:level2
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:"Courier New";}
-@list l0:level3
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
-@list l0:level4
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Symbol;}
-@list l0:level5
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:"Courier New";}
-@list l0:level6
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
-@list l0:level7
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Symbol;}
-@list l0:level8
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:"Courier New";}
-@list l0:level9
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
-@list l1
-	{mso-list-id:489293725;
-	mso-list-type:hybrid;
-	mso-list-template-ids:1559516070 134807553 134807555 134807557 134807553 134807555 134807557 134807553 134807555 134807557;}
-@list l1:level1
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Symbol;}
-@list l1:level2
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:"Courier New";}
-@list l1:level3
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
-@list l1:level4
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Symbol;}
-@list l1:level5
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:"Courier New";}
-@list l1:level6
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
-@list l1:level7
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Symbol;}
-@list l1:level8
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:"Courier New";}
-@list l1:level9
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
-
--->
-</style></head>
-
 Features | Barriers
 -- | --
 ·       Structure is number one priority ·       Need a quick patient update: returned from hospital, has fever, problems swallowing, etc. ·       Sharing information with the family: good day, activities, what went wrong, etc.·       Show that we improve quality of life for PLWD·       Involvement of PLWD·       Insights in sleep (determining factor)·       Follow-up on tasks and whether they are performed (e.g., medication intake, toileting) or need a redo | ·       Old habits are hard to exchange (e.g., paper files)
 
-</html>
+
 
 _Table 5: Overview of desired features and barriers coupled to a journaling application for day care caregivers._
 
