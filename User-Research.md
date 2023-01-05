@@ -328,7 +328,7 @@ The informal caregiver can create a care circle, containing a group of people in
 
 >![Picture 18](https://github.com/imec-int/monument-plwd/blob/main/images/image-18.png)
 ***
-_Figure 18: Screenshot from the webapplication providing information about the PLWD's care circle (top) and showing the option to add other informal caregivers or contact persons (bottom) _
+_Figure 18: Screenshot from the webapplication providing information about the PLWD's care circle (top) and showing the option to add other informal caregivers or contact persons (bottom)_
 
 ### 5.	Calendar
 
@@ -557,15 +557,42 @@ In summary, the prototype developed in this work package provides structural and
 
 ## Appendix A
 
+>![Picture A1](https://github.com/imec-int/monument-plwd/blob/main/images/image-A1.png)
+***
+_Figure A1: Overview of tasks and challenges of how caregivers support daily activities._
+
+>![Picture A2](https://github.com/imec-int/monument-plwd/blob/main/images/image-A2.png)
+***
+_Figure A2: Overview of tasks and challenges related to the protection of caregivers' and PLWD's safety._
+
+>![Picture A3](https://github.com/imec-int/monument-plwd/blob/main/images/image-A3.png)
+***
+_Figure A3: Scenario illustrating the initial remote monitoring concept._
+
+>![Picture A4](https://github.com/imec-int/monument-plwd/blob/main/images/image-A4.png)
+***
+_Figure A4: Wireframes illustrating the activity tracker of the initial concept._
+
+>![Picture A5](https://github.com/imec-int/monument-plwd/blob/main/images/image-A5.png)
+***
+_Figure A5: Wireframes illustrating the diary feature an trends page of the initial concept._
 
 
+>![Picture A6](https://github.com/imec-int/monument-plwd/blob/main/images/image-A6.png)
+***
+_Figure A6: Figure summarizing the main advantages of journaling indicated by informal caregivers._
 
+>![Picture A7](https://github.com/imec-int/monument-plwd/blob/main/images/image-A7.png)
+***
+_Figure A7: Figure summarizing the challenges associated with a journaling task as perceived by informal caregivers._
 
+>![Picture A8](https://github.com/imec-int/monument-plwd/blob/main/images/image-A8.png)
+***
+_Figure A8: Mock-up of a remote monitoring platform created by family caregivers._ 
 
-
-
-
-
+>![Picture A8](https://github.com/imec-int/monument-plwd/blob/main/images/image-A8.png)
+***
+_Figure A9: Mock-up of a remote monitoring platform created by voluntary caregivers._ 
 
 
 
