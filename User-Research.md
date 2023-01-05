@@ -378,7 +378,7 @@ _Thereafter, he adds an appointment at the Odense House at 16:00 to the calendar
 
 The primary caregiver took the role as caregiver. The Odense house contact and the PLWD were played by two employees of the Odense House in Mechelen. We decided not to include the PLWD at this stage of the testing for safety reasons and to avoid panic or confusion the role play might cause.
 
->![Picture 22](https://github.com/imec-int/monument-plwd/blob/main/images/image-22.png)
+>![Picture 22](https://github.com/imec-int/monument-plwd/blob/main/images/image-22.jpg)
 ***
 _Figure 22: Picture taken during the role play testing the remote monitoring prototype_
 
