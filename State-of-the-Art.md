@@ -238,7 +238,7 @@ Interest in technnology is high, but adoption is low. This might be an indicatio
 
 
 
-# 5. What is the need-solution fit of the future innovation? 
+# 4. What is the need-solution fit of the future innovation? 
 
 ### The main [takeaways](https://agelab.mit.edu/index.php/system/files/2018-12/2292-2803-1-SM.pdf) to create a need-solution fit are: 
 
