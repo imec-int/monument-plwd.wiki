@@ -326,7 +326,20 @@ The table below provides an overview of existing sensors that can provide insigh
 | Sensor | Potential Use Case | Pro | Con | Potential Type | 
 | --- | --- |--- |--- |--- |
 | Microphone | Capture if the PLWD is having a conversation and how many people are participating | Anonymous, Measures sound waves that can provide insights via algorithms in: Crowd intensity, Speaker recognition, Location of speaker, Emotions during interaction, Visitor detection (doorbell) | For speaker recognition and location, each space should be measured so location can be calculated | 6 array microphone |
-| --- | --- |--- |--- |--- |
 | Camera | The camera detects whether other people are present in the room and might even detect whether they are having a conversation | Can provide more visual insights if interesting events are detected. It can count people or emotions during interaction | Intrusive, Not anonymous, Need multiple cameras for every room | Google vision kit, Nest camera | 
 
 
+The table below provides an overview of existing sensors that can provide insights into the tasks surrounding the user: 
+
+| Sensor | Potential Use Case | Pro | Con | Potential Type | 
+| --- | --- |--- |--- |--- |
+|Accelerometer + gyroscope| Movement in the house  excessive moving in the house might be indication of restlessness and stress |Measures: Direction of movement, Speed of movement, Rotation of movement |Must stick to person/devices |
+smartphone or mbientlab |
+| Pressure surface mat | Can measure whether individual has been in certain location for too long (e.g. bed, chair, …)
+Or leaves a certain area (doormat) |Measures pressure over larger surface | Binary response | Large mat rs pressure sensor |
+| Smart Plugs | Measure Electricity usage which can deduce daily Patterns or danger: Cooking, Tv, Coffee making, … |Can be used to detect usage of electrical appliances
+Easy to install by end users |With certain appliances it will be less convenient to plug in (for example oven) | Wemo |
+| Sunlight sensor | Detect if sunlights enters the house (combination with weather data can give information if the PLWD opens the curtains) |Can detect all types of light sources: 
+e.g. PLWD gets up at night and turns on the light |Depending on the room, light sensitivity might vary and extra calculations will need to happen to detect what is going on|Sunlight sensor |
+| Proximity sensors| Opening doors, windows, fridge, medication cabinet …to detect behavior |Simple 1-0 counting, Anonymous, Measure up to 0,3m from object, Long functional life |May not be compatible with all types of materials | EnOcean SDO 05|
+| Air quality sensor | Give indications towards environment of the PLWD: humidity can cause individuals to feel unwell | Can support a healthy living environment: e.g. voc, co2 treshold levels are reached | Only indicates the levels, does not take action |Grove - AHT20 I2C Industrial Grade Temperature and Humidity Sensor or Grove Multichannel gas sensor V2 |
