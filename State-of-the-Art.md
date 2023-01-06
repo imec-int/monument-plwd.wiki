@@ -367,8 +367,8 @@ The table below provides an overview of existing sensors that can provide insigh
 
 | Sensor | Potential Use Case | Pro | Con | Potential Type | 
 | --- | --- |--- |--- |--- |
-| EDA/GSR | Warning caregiver when emotions of individual become too intense (e.g. stress) |Measures intensity of emotions via sweat secretion |Does not measure type of emotion | Meatwear (upcoming) |
-| HRV | Warning caregiver when emotions of individual become too intense (e.g. stress) |Relative direct and accurate measure of stress|Workout can influence the measurement|Byteflies|
+| EDA/GSR | Warning caregiver when emotions of individual become too intense (e.g. stress) |Measures intensity of emotions via sweat secretion |Does not measure type of emotion | [Empatica](https://www.empatica.com/en-eu/) |
+| HRV | Warning caregiver when emotions of individual become too intense (e.g. stress) |Relative direct and accurate measure of stress|Workout can influence the measurement|[Byteflies](https://byteflies.com)|
 
 _Table 4: Sensors to measure experience_
 
@@ -377,8 +377,8 @@ The table below provides an overview of gateway elements needed to flow data fro
 | Sensor | Pro | Con | Potential Type | 
 | --- |--- |--- |--- |
 | Tiny computer | Limited investment, Fast implementation (more flexible, faster coding, scalable) | Consumes more power
-Need for SD card (regular RPI) or preprogramming (raspberry pi compute module) | Raspberry Pi 4 (Single board computer)|
-| Microcontroller | Allows to send real time data to gateway when connected to sensor , Multiple sensors can be connected if in same location |It increases the size of the sensor so it cannot easily be attached to smaller objects to measure interaction for example |Arduino uno rev 3 or feather|
+Need for SD card (regular RPI) or preprogramming (raspberry pi compute module) | [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) (Single board computer)|
+| Microcontroller | Allows to send real time data to gateway when connected to sensor , Multiple sensors can be connected if in same location |It increases the size of the sensor so it cannot easily be attached to smaller objects to measure interaction for example |[Arduino uno rev 3](https://store.arduino.cc/products/arduino-uno-rev3) or [Adafruit feather](https://www.kiwi-electronics.com/nl/adafruit-feathers-arduino-compatibel-230)|
 
 _Table 5: Gateway elements to allow dataflow
 
