@@ -30,7 +30,7 @@ The types of responsibilities they take on depend on the physical location in re
 
 INSERT IMAGE S1
 
-_Figure 1: Tasks and responsibilities of the informal caregiver in relation to the physical location of the PLWD _
+_Figure 1: Tasks and responsibilities of the informal caregiver in relation to the physical location of the PLWD_
 
 ## What are the current needs of informal caregivers? 
 **Ability to let things go:** As a caregiver you feel responsible for the safety (transportation, cooking, …), daily habits, hygiene,… of the PWLD. Fear and safety worries have the biggest impact on the life of a caregiver, which makes the biggest need being able to relax and let go for a minute. ​
@@ -78,54 +78,66 @@ Additionally our [desk research](https://agelab.mit.edu/index.php/system/files/2
 3. Front door monitoring (12%) 
 
 [A study](: https://www.imec.be/nl/expertises/imec-digimeter/digimeter-2019) in Flanders shows a growing interest in digital technologies, independent of age. People feel that technologies can make their life easier and more comfortable, but they are not convinced yet it will improve the relationship with their family and friends. Yet when looking at the percentages above, we notice a slow adoption rate that goes hand in hand with a lack of awareness of these technologies. 
-The lack of awareness can be resolved in this project by the different pilot partners introducing informal carers to potential assistive technologies. Therefore the first step in this state of the art study was to further dive into the different types of assistive technologies and how they can help the informal carers to take on their caregiving tasks. In case of dementia we identified 5 types of assistive technologies, which means one extra category was added the the official categories identified by the Alzheimer liga. The picture below provides an overview of the different categories of assisted technologies. 
+The lack of awareness can be resolved in this project by the different pilot partners introducing informal carers to potential assistive technologies. Therefore the first step in this state of the art study was to further dive into the different types of assistive technologies and how they can help the informal carers to take on their caregiving tasks. In case of dementia we identified 5 types of assistive technologies, which means one extra category was added the the official categories identified by the [Alzheimer Society](https://www.alzheimers.org.uk/sites/default/files/migrate/downloads/factsheet_assistive_technology_%25E2%2580%2593_devices_to_help_with_everyday_living.pdf). The picture below provides an overview of the different categories of assisted technologies. 
 
 INSERT IMAGE 
-_Figure 3: Identified assistive technologies for informal carers of PLWD _
+_Figure 3: Identified assistive technologies for informal carers of PLWD_
 
 
 ## Types of assistive technologies: 
 
 ### a. Resilience
-Resilience of the caregiver often determines whether a PLWD can remain living at home or needs to move to assisted living conditions.  As informal caregivers are a very important element in the care system, there are several support mechanisms in place for them to remain resilient.  The digital mechanisms are mainly platforms and online communities, providing them with the right information, access to support groups, … 
-Online learning content for caregivers: 
-e.g. https://www.dementie.be/vormingspakket-wat-werkt/
-Online support program for caregivers of people living with dementia:
-e.g. https://www.smartpatients.com/partners/fca 
-Platforms that provide information to caregivers:
-e.g. https://www.alz.org/
+Resilience of the caregiver often determines whether a PLWD can remain living at home or needs to move to assisted living conditions.  As informal caregivers are a very important element in the care system, there are several support mechanisms in place for them to remain resilient.  The digital mechanisms are mainly platforms and online communities, providing them with the right information, access to support groups, etc. Some examples of initiatives that support informal caregivers in their resilience are:  
+* Online learning content for caregivers: e.g. https://www.dementie.be/vormingspakket-wat-werkt/
+* Online support program for caregivers of people living with dementia: e.g. https://www.smartpatients.com/partners/fca 
+* Platforms that provide information to caregivers: e.g. https://www.alz.org/
 
 ### b. Daily living activities
-When the stage of dementia evolves over time, the informal caregiver becomes more responsible for the different daily activities of the PLWD. Think of cooking, washing, medication adherence, etc. Some assisted technologies focus on supporting the caregiver taking over some of these tasks of the PLWD. These are mainly tasks for which you rely on memory, orientation or communication and affect their daily life. 
+When the stage of dementia evolves over time, the informal caregiver becomes more responsible for the different daily activities of the PLWD. Think of cooking, washing, medication adherence, etc. [Some assisted technologies](https://www.alzheimers.org.uk/sites/default/files/migrate/downloads/factsheet_assistive_technology_%25E2%2580%2593_devices_to_help_with_everyday_living.pdf ) focus on supporting the caregiver taking over some of these tasks of the PLWD. These are mainly tasks for which you rely on memory, orientation or communication and affect their daily life. There are different types of technologies that can support the daily tasks: 
+1. Automated prompts and reminders 
+2. Clocks and calendar
+3. Medication Aids
+4. Locator devices
+5. Communication Aids
+6. Household Aids 
 
-Automated prompts and reminders: Over time it becomes a 24/7 activity for the caregiver to support the PLWD in their daily activities (washing, coocking, … but even simple tasks as taking a glass of water). This often overburdens the caregiver and impacts their resilience. Prompts and reminders that can support the caregiver in reminding the PLWD of tasks, can lower the burden of the caregiver.
-      A calendar system with connected callcenter to call PLWD and remind them of upcoming events e.g. NZOA https://www.witgelekruis.be/sites/default/files/editor/files/nzoa_professionele_folder_2019.pdf
-      Motion sensors that will play sound/a voice message of your choice when motion is detected e.g https://www.talkingproducts.com/collections/talking-pir-motion-sensors-independent-living
-      Video guidance showing how to use an object: e.g. https://wearehowdoi.com/ or https://www.autono.me.uk/
-      Devices that play messages at a certain point in time: e.g. https://uedata.amazon.com/Wellness-Wizard-Electronic-Caregivers-Assistant/dp/B0010XPKH4
-                      Research Example: Audio Visual instructions on how to wash hands Mihailidis et al, 2008 Audio-visual system dedicating e.g. how to wash hands in a bathroom. The system uses video processing techniques to perceive how the washing activity is done. The system can remind the person with PLWD. The system is able to call the caregiver when the person does not follow wash instructions​
+The pictures below provide a more in depth explanation on how these technologies can contribute to the daily tasks of informal carers and PLWD. 
+
+INSERT IMAGE 
+_Figure 4: Types of assistive technologies contributing to daily living _
+
+INSERT IMAGE 
+_Figure 5: Types of assistive technologies contributing to daily living_ 
+
+Some examples of automated prompts and reminders are: 
+A calendar system with connected callcenter to call PLWD and remind them of upcoming events e.g. [NZOA](https://www.witgelekruis.be/sites/default/files/editor/files/nzoa_professionele_folder_2019.pdf)
+Motion sensors that will play sound/a voice message of your choice when motion is detected e.g [Talking products](https://www.talkingproducts.com/collections/talking-pir-motion-sensors-independent-living)
+Video guidance showing how to use an object: [Wearehowdoi](https://wearehowdoi.com/) or [Autono.me](https://www.autono.me.uk/) 
+Devices that play messages at a certain point in time: e.g. [Wellness wizard](https://uedata.amazon.com/Wellness-Wizard-Electronic-Caregivers-Assistant/dp/B0010XPKH4)
+
+Some examples of clocks and calendar devices are: 
+Light system that reminds the individual of day and night rhythm: e.g. [Philips light therapy](https://www.usa.philips.com/c-m-pe/light-therapy) 
+Clocks help to remind the PLWD what day, but also what section of the day they are in: e.g. [Calendar clock](https://www.alzstore.com/2-in-1-calendar-clock-p/0041.htm) 
+Digital calendar that structures the day and reminds the PLWD of their daily activities: e.g. [BBrain Family G2](hulpmiddelwereld.be)
+
+Some examples of medication aids are: 
+Automatic pill dispensers that dispense the correct dose of medication scheduled in time and send alert to caregiver when pills are missed: e.g. [Live Fine Automatic Pill dispenser](https://www.ninelife.be/products/livefine-automatic-pill-dispenser-wsolid-white-lids-included-28day-electronic-medication-organizer-with-alerts-flashing-light-and-safety-latch-dispenses-prescriptions-up-to-6-times-per-day) 
+A robot serving as a health and wellness companion that reminds the PLWD to take their daily medication or other health related actions: e.g. [Pillohealth](https://pillohealth.com/platform)
+
+Some examples of Locator devices are: 
+Finding items close or further away via gps and/or ring sound: e.g. [Tile app](https://www.thetileapp.com/en-us/how-it-works) or [Sitecon Key Finder](https://www.sitconsecurity.be/key-finder-set.html?gclid=EAIaIQobChMIlLimuIXx7gIVIUiRBR2zoAcpEAQYDSABEgKzlPD_BwE)
+
+Some examples of communication aids are: 
+Special telephones that have the pictures of the main contacts so they can easily click on the picture and call the caregiver e.g. [Tiptel Ergophone 12](https://www.tiptel.nl/nl/4/1020030/ergophone-12.aspx) 
+
+Some examples of household aids: 
+Many of the household aids are services such as cleaning personnel, … that the informal caregivers can lean on for extra help. These are mainly cleaning services and meal providers.​
+There are some existing platforms that connect caregivers with professionals or volunteers that can provide assistance/support in to help the daily living of both PLWD and caregiver more comfortable.
+
+Another interesting example is from a research project in which they provide audio visual instructions on how to wash hands. Research Example: Audio Visual instructions on how to wash hands by [Mihailidis et al. (2008)](https://bmcgeriatr.biomedcentral.com/articles/10.1186/1471-2318-8-28). The audio-visual system uses video processing techniques to perceive how the washing activity is done. The system can remind the person with PLWD how and to wash their hands. The system is also able to call the caregiver when the person does not follow wash instructions. ​
       
-Clocks and calendar: Clocks and calendars are mainly used to structure the day and at the same time serve as a reminder for the PLWD. Structure important for both the caregiver and the PLWD as they feel more in control of the situation. 
-      Light system that reminds the individual of day and night rhythm: e.g. https://www.usa.philips.com/c-m-pe/light-therapy
-      Clocks help to remind the PLWD what day, but also what section of the day they are in: e.g. https://www.alzstore.com/2-in-1-calendar-clock-p/0041.htm
-      Digital calendar that structures the day and reminds the PLWD of their daily activities: e.g. BBrain Family G2 - Altijd in contact met familie (hulpmiddelwereld.be)
-
-Medication aids: Taking the right dosage of medication is very important for both caregiver and PLWD. Medication aids help to remind when the medication should be taken and allows to control whether the medication has been taken. 
-      Automatic pill dispensers that dispense the correct dose of medication scheduled in time and send alert to caregiver when pills are missed: e.g. Smartphone Connected Automatic Pill Dispenser | Medicine Organizer wit | NineLife – Europe​
-      A robot serving as a health and wellness companion that reminds the PLWD to take their daily medication or other health related actions: e.g. https://pillohealth.com/platform
-
-Locator devices: Locator devices are mainly used to help find things that are regularly misplaced for example keys or wallet and help the carers supporting the PLWD to find the items back. 
-      Finding items close or further away via gps and/or ring sound: e.g. https://www.thetileapp.com/en-us/how-it-works or https://www.sitconsecurity.be/key-finder-set.html?gclid=EAIaIQobChMIlLimuIXx7gIVIUiRBR2zoAcpEAQYDSABEgKzlPD_BwE
-
-Communication aids: One of the main concerns of caregivers is that the PLWD will not know how to answer the phone when they try to reach them, or they cannot call them in case they need to get a hold of the caregiver. 
-      Special telephones that have the pictures of the main contacts so they can easily click on the picture and call the caregiver e.g. Tiptel Ergophone 12 nummerkiezer - bestellen - Low Vision Shop
-
-Household aids: Over the years, the PLWD starts having difficulties to take on household tasks because of the memory loss, orientation difficulties, etc. They either get confused in the middle of a task or stop doing them at all, consequently, the caregiver starts to feel and becomes responsible for all the household chores on top of their other caregiving responsibilities. Which often leads to an overburdened caregiver. 
-      Many of the household aids are services such as cleaning personnel, … that the informal caregivers can lean on for extra help. These are mainly cleaning services and meal providers.​
-      There are some existing platforms that connect caregivers with professionals or volunteers that can provide assistance/support in to help the daily living of both PLWD and caregiver more comfortable.
-
-### c. Technologies that support the informal caregiver to keep the PLWD safe
-It is important that informal caregivers of people with dementia know that their loved one is safe in their home, especially if they live alone or if they leave them alone for a couple of hours. Technology that supports someone to remain safe can help them to stay living at home for longer. Often safety devices can be linked to telecare systems. 
+### c. Safety
+It is important that informal caregivers of people with dementia know that their loved one is safe in their home, especially if they live alone or if they leave them alone for a couple of hours. Technology that supports someone to remain safe can help them to stay living at home for longer. Often safety devices can be linked to telecare systems. The main difference is that telecare systems will alert an individual when something goes wrong, this is not the case for assistive technologies that focus on safety, they focus more on prevention.  
 
 Automatic devices: There is a lot of danger related to devices not being turned on or off when the caregiver is not around. Automatic devices allow to automatically turn a device on or off to ensure the safety of the PLWD and other cohabitants.
       Lights that are automatically are turned on when movement is detected or light up the pathway to the bathroom to prevent falling or wandering e.g. https://shop.alzheimers.org.uk/help-around-the-home/Get-up-in-the-night-sensor-light​
