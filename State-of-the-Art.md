@@ -28,14 +28,15 @@ There are 4 categories in which an informal caregiver takes on responsabilities:
 
 The types of responsibilities they take on depend on the physical location in relation to the person living with dementia (=PLWD). The picture below explains the differences between informal caregivers living with the person living with dementia or not and whether they are in the same physical location. 
 
-INSERT IMAGE S1
+>![Picture S1](https://github.com/imec-int/monument-plwd/blob/main/images/image-S1.png)
+***
 
 _Figure 1: Tasks and responsibilities of the informal caregiver in relation to the physical location of the PLWD_
 
 ## What are the current needs of informal caregivers? 
-**Ability to let things go:** As a caregiver you feel responsible for the safety (transportation, cooking, …), daily habits, hygiene,… of the PWLD. Fear and safety worries have the biggest impact on the life of a caregiver, which makes the biggest need being able to relax and let go for a minute. ​
-**Lowering the burden:** The caregiver becomes responsible for the caregiving on top of other daily responsibilities. This often entails: Organizing/Structuring the PLWD’s day., Household chores and hygiene of PLWD, Engaging and transporting PLWD (e.g. leisure activities or doctor) Therefore, the informal caregiver mainly needs solutions that can lower their burden of the above tasks to keep the workload manageable and they can focus on ‘caring’ in the true sense of the word​
-**Connecting with the PLWD (person living with dementia): **They need to learn how to reconnect with a loved one (what do they feel and how can they connect), but also being able to reach them when they are not physically present (e.g. having them pick up the phone)
+* **Ability to let things go:** As a caregiver you feel responsible for the safety (transportation, cooking, …), daily habits, hygiene,… of the PWLD. Fear and safety worries have the biggest impact on the life of a caregiver, which makes the biggest need being able to relax and let go for a minute. ​
+* **Lowering the burden:** The caregiver becomes responsible for the caregiving on top of other daily responsibilities. This often entails: Organizing/Structuring the PLWD’s day., Household chores and hygiene of PLWD, Engaging and transporting PLWD (e.g. leisure activities or doctor) Therefore, the informal caregiver mainly needs solutions that can lower their burden of the above tasks to keep the workload manageable and they can focus on ‘caring’ in the true sense of the word​
+* **Connecting with the PLWD (person living with dementia):** They need to learn how to reconnect with a loved one (what do they feel and how can they connect), but also being able to reach them when they are not physically present (e.g. having them pick up the phone)
 
 # 2. What are the current assistive technologies they use and existing technologies they could use to lower the burden of their        caregiving activities? 
 
@@ -51,13 +52,13 @@ They can range from simple devices (e.g. alarm clock) to very complex devices (e
 These assistive technologies can be further [categorised according to their purpose](https://www.alzheimers.org.uk/sites/default/files/migrate/downloads/factsheet_assistive_technology_%25E2%2580%2593_devices_to_help_with_everyday_living.pdf):  
 * **Daily living:** technologies that can support individuals with their daily tasks and habits
 * **Safety:** technologies that can provide safety to the individuals by either preventing danger or supporting safe behaviour
-* **Telecare: ** technologies that can raise an alarm in case something goes wrong 
+* **Telecare:** technologies that can raise an alarm in case something goes wrong 
 * **Engagement, social participation & leisure:** technologies that can provide entertainment, mental stimulation or connection amongst individuals
 
 The image below provides an overview of the different types of technologies according to their purpose::
 
-INSERT IMAGE 
-
+>![Picture S2](https://github.com/imec-int/monument-plwd/blob/main/images/image-S2.png)
+***
 _Figure 2: Types of assistive technologies according to their purpose_ 
 
 **Important disclaimer:** _“Assistive technology can never replace human contact and interaction and it should never be used for this purpose. Doing so may lead to feelings of isolation and loneliness for the person with dementia. It is also important to be aware that assistive technology will not eliminate risk. It can only assist people in improving their safety and wellbeing, not provide perfect solutions.” (Alzheimer Association p5 Assistive technology – devices to help with everyday living)_
@@ -77,10 +78,11 @@ Additionally our [desk research](https://agelab.mit.edu/index.php/system/files/2
 2. Light sensors that turn on when someone passes by the sensor (24%) 
 3. Front door monitoring (12%) 
 
-[A study](: https://www.imec.be/nl/expertises/imec-digimeter/digimeter-2019) in Flanders shows a growing interest in digital technologies, independent of age. People feel that technologies can make their life easier and more comfortable, but they are not convinced yet it will improve the relationship with their family and friends. Yet when looking at the percentages above, we notice a slow adoption rate that goes hand in hand with a lack of awareness of these technologies. 
+A [study](https://www.imec.be/nl/expertises/imec-digimeter/digimeter-2019) in Flanders shows a growing interest in digital technologies, independent of age. People feel that technologies can make their life easier and more comfortable, but they are not convinced yet it will improve the relationship with their family and friends. Yet when looking at the percentages above, we notice a slow adoption rate that goes hand in hand with a lack of awareness of these technologies. 
 The lack of awareness can be resolved in this project by the different pilot partners introducing informal carers to potential assistive technologies. Therefore the first step in this state of the art study was to further dive into the different types of assistive technologies and how they can help the informal carers to take on their caregiving tasks. In case of dementia we identified 5 types of assistive technologies, which means one extra category was added the the official categories identified by the [Alzheimer Society](https://www.alzheimers.org.uk/sites/default/files/migrate/downloads/factsheet_assistive_technology_%25E2%2580%2593_devices_to_help_with_everyday_living.pdf). The picture below provides an overview of the different categories of assisted technologies. 
 
-INSERT IMAGE 
+>![Picture S3](https://github.com/imec-int/monument-plwd/blob/main/images/image-S3.png)
+***
 _Figure 3: Identified assistive technologies for informal carers of PLWD_
 
 
@@ -103,36 +105,38 @@ When the stage of dementia evolves over time, the informal caregiver becomes mor
 
 The pictures below provide a more in depth explanation on how these technologies can contribute to the daily tasks of informal carers and PLWD. 
 
-INSERT IMAGE 
-_Figure 4: Types of assistive technologies contributing to daily living _
+>![Picture S4](https://github.com/imec-int/monument-plwd/blob/main/images/image-S4.png)
+***
+_Figure 4: Types of assistive technologies contributing to daily living_
 
-INSERT IMAGE 
+>![Picture S5](https://github.com/imec-int/monument-plwd/blob/main/images/image-S5.png)
+***
 _Figure 5: Types of assistive technologies contributing to daily living_ 
 
 Some examples of automated prompts and reminders are: 
-A calendar system with connected callcenter to call PLWD and remind them of upcoming events e.g. [NZOA](https://www.witgelekruis.be/sites/default/files/editor/files/nzoa_professionele_folder_2019.pdf)
-Motion sensors that will play sound/a voice message of your choice when motion is detected e.g [Talking products](https://www.talkingproducts.com/collections/talking-pir-motion-sensors-independent-living)
-Video guidance showing how to use an object: [Wearehowdoi](https://wearehowdoi.com/) or [Autono.me](https://www.autono.me.uk/) 
-Devices that play messages at a certain point in time: e.g. [Wellness wizard](https://uedata.amazon.com/Wellness-Wizard-Electronic-Caregivers-Assistant/dp/B0010XPKH4)
+* A calendar system with connected callcenter to call PLWD and remind them of upcoming events e.g. [NZOA](https://www.witgelekruis.be/sites/default/files/editor/files/nzoa_professionele_folder_2019.pdf)
+* Motion sensors that will play sound/a voice message of your choice when motion is detected e.g [Talking products](https://www.talkingproducts.com/collections/talking-pir-motion-sensors-independent-living)
+* Video guidance showing how to use an object: [Wearehowdoi](https://wearehowdoi.com/) or [Autono.me](https://www.autono.me.uk/) 
+* Devices that play messages at a certain point in time: e.g. [Wellness wizard](https://uedata.amazon.com/Wellness-Wizard-Electronic-Caregivers-Assistant/dp/B0010XPKH4)
 
 Some examples of clocks and calendar devices are: 
-Light system that reminds the individual of day and night rhythm: e.g. [Philips light therapy](https://www.usa.philips.com/c-m-pe/light-therapy) 
-Clocks help to remind the PLWD what day, but also what section of the day they are in: e.g. [Calendar clock](https://www.alzstore.com/2-in-1-calendar-clock-p/0041.htm) 
-Digital calendar that structures the day and reminds the PLWD of their daily activities: e.g. [BBrain Family G2](hulpmiddelwereld.be)
+* Light system that reminds the individual of day and night rhythm: e.g. [Philips light therapy](https://www.usa.philips.com/c-m-pe/light-therapy) 
+* Clocks help to remind the PLWD what day, but also what section of the day they are in: e.g. [Calendar clock](https://www.alzstore.com/2-in-1-calendar-clock-p/0041.htm) 
+* Digital calendar that structures the day and reminds the PLWD of their daily activities: e.g. [BBrain Family G2](hulpmiddelwereld.be)
 
 Some examples of medication aids are: 
-Automatic pill dispensers that dispense the correct dose of medication scheduled in time and send alert to caregiver when pills are missed: e.g. [Live Fine Automatic Pill dispenser](https://www.ninelife.be/products/livefine-automatic-pill-dispenser-wsolid-white-lids-included-28day-electronic-medication-organizer-with-alerts-flashing-light-and-safety-latch-dispenses-prescriptions-up-to-6-times-per-day) 
-A robot serving as a health and wellness companion that reminds the PLWD to take their daily medication or other health related actions: e.g. [Pillohealth](https://pillohealth.com/platform)
+* Automatic pill dispensers that dispense the correct dose of medication scheduled in time and send alert to caregiver when pills are missed: e.g. [Live Fine Automatic Pill dispenser](https://www.ninelife.be/products/livefine-automatic-pill-dispenser-wsolid-white-lids-included-28day-electronic-medication-organizer-with-alerts-flashing-light-and-safety-latch-dispenses-prescriptions-up-to-6-times-per-day) 
+* A robot serving as a health and wellness companion that reminds the PLWD to take their daily medication or other health related actions: e.g. [Pillohealth](https://pillohealth.com/platform)
 
 Some examples of Locator devices are: 
-Finding items close or further away via gps and/or ring sound: e.g. [Tile app](https://www.thetileapp.com/en-us/how-it-works) or [Sitecon Key Finder](https://www.sitconsecurity.be/key-finder-set.html?gclid=EAIaIQobChMIlLimuIXx7gIVIUiRBR2zoAcpEAQYDSABEgKzlPD_BwE)
+* Finding items close or further away via gps and/or ring sound: e.g. [Tile app](https://www.thetileapp.com/en-us/how-it-works) or [Sitecon Key Finder](https://www.sitconsecurity.be/key-finder-set.html?gclid=EAIaIQobChMIlLimuIXx7gIVIUiRBR2zoAcpEAQYDSABEgKzlPD_BwE)
 
 Some examples of communication aids are: 
-Special telephones that have the pictures of the main contacts so they can easily click on the picture and call the caregiver e.g. [Tiptel Ergophone 12](https://www.tiptel.nl/nl/4/1020030/ergophone-12.aspx) 
+* Special telephones that have the pictures of the main contacts so they can easily click on the picture and call the caregiver e.g. [Tiptel Ergophone 12](https://www.tiptel.nl/nl/4/1020030/ergophone-12.aspx) 
 
 Some examples of household aids: 
-Many of the household aids are services such as cleaning personnel, … that the informal caregivers can lean on for extra help. These are mainly cleaning services and meal providers.​
-There are some existing platforms that connect caregivers with professionals or volunteers that can provide assistance/support in to help the daily living of both PLWD and caregiver more comfortable.
+* Many of the household aids are services such as cleaning personnel, … that the informal caregivers can lean on for extra help. These are mainly cleaning services and meal providers.​
+* There are some existing platforms that connect caregivers with professionals or volunteers that can provide assistance/support in to help the daily living of both PLWD and caregiver more comfortable.
 
 Another interesting example is from a research project in which they provide audio visual instructions on how to wash hands. Research Example: Audio Visual instructions on how to wash hands by [Mihailidis et al. (2008)](https://bmcgeriatr.biomedcentral.com/articles/10.1186/1471-2318-8-28). The audio-visual system uses video processing techniques to perceive how the washing activity is done. The system can remind the person with PLWD how and to wash their hands. The system is also able to call the caregiver when the person does not follow wash instructions. ​
       
@@ -144,27 +148,28 @@ It is important that informal caregivers of people with dementia know that their
 
 The pictures below provide a more in depth explanation on how these technologies can contribute to the safety of informal carers and PLWD. 
 
-INSERT IMAGE
+>![Picture S6](https://github.com/imec-int/monument-plwd/blob/main/images/image-S6.png)
+***
 
-Figure X 
+_Figure 6: Overview of types of technologies supporting safety_ 
 
 Some examples of automatic devices are: 
-Lights that are automatically are turned on when movement is detected or light up the pathway to the bathroom to prevent falling or wandering e.g. [Night sensor light](https://shop.alzheimers.org.uk/help-around-the-home/Get-up-in-the-night-sensor-light​)
-Smart plugs (with timer) to control devices that can stay on for too long e.g [smart plugs](https://www.bol.com/nl/p/smart-plug-google-home-wifi-tijdschakelaar-met-2-usb-poort-slimme-stekker-met-timer/9200000113140928/?country=BE​)
-Faucet movement sensor so water does not keep running e.g. [Xiaomi faucet sensor](https://bestxiaomiproducts.com/xiaomi-faucet-infrared-motion-sensor-latest-price-and-review/​)
-Preventing burns from hot water with anti-scald device: e.g. [Anti-Scald](https://www.alzstore.com/anti-scald-device-p/0200.htm) 
-Coocking stove add on that automatically shuts off when you are distracted or have left the kitchen: e.g. [Coocking stove add on](https://iguardfire.com/new-iguardstove-page/?v=4326ce96e26c​)
+* Lights that are automatically are turned on when movement is detected or light up the pathway to the bathroom to prevent falling or wandering e.g. [Night sensor light](https://shop.alzheimers.org.uk/help-around-the-home/Get-up-in-the-night-sensor-light​)
+* Smart plugs (with timer) to control devices that can stay on for too long e.g [smart plugs](https://www.bol.com/nl/p/smart-plug-google-home-wifi-tijdschakelaar-met-2-usb-poort-slimme-stekker-met-timer/9200000113140928/?country=BE​)
+* Faucet movement sensor so water does not keep running e.g. [Xiaomi faucet sensor](https://bestxiaomiproducts.com/xiaomi-faucet-infrared-motion-sensor-latest-price-and-review/​)
+* Preventing burns from hot water with anti-scald device: e.g. [Anti-Scald](https://www.alzstore.com/anti-scald-device-p/0200.htm) 
+* Coocking stove add on that automatically shuts off when you are distracted or have left the kitchen: e.g. [Coocking stove add on](https://iguardfire.com/new-iguardstove-page/?v=4326ce96e26c​)
 
 Some examples of emergency sensors: 
-Combined emergency detection: falling, fire, … e.g. [Nobi lamp](https://nobi.life/)
-Fall detection: e.g. [Apple Watch](https://support.apple.com/en-us/HT208944)
-Smoke detector with app notifying in case of emergency: e.g. [Fibaro](https://www.fibaro.com/en/products/smoke-sensor/)
+* Combined emergency detection: falling, fire, … e.g. [Nobi lamp](https://nobi.life/)
+* Fall detection: e.g. [Apple Watch](https://support.apple.com/en-us/HT208944)
+* Smoke detector with app notifying in case of emergency: e.g. [Fibaro](https://www.fibaro.com/en/products/smoke-sensor/)
 
 Some examples of technologies for wandering: 
-GPS tracking devices (watch insole, cell phone) allows to track the exact location of a PLWD e.g. [Angelsense](https://www.angelsense.com)
-A newer evolution are patches that can be worn on the upper back and warn the caregiver when the PLWD is out of range. e.g. [Patch](https://www.alzstore.com/alerta-wandering-alarm-patch-p/0902.htm​)
-Door or motion alarm kits notify the caregiver when for example the front door is opened, medication cabinet, … e.g. [door sensor](https://www.alzstore.com/door-alarm-sensor-kit-p/0070.htm​)
-Special door locks/alarms prevent the PLWD from wandering or notifies the caregiver when the PLWD is wandering e.g. [door lock](https://www.alzstore.com/confounding-door-lock-p/0247.htm​)
+* GPS tracking devices (watch insole, cell phone) allows to track the exact location of a PLWD e.g. [Angelsense](https://www.angelsense.com)
+* A newer evolution are patches that can be worn on the upper back and warn the caregiver when the PLWD is out of range. e.g. [Patch](https://www.alzstore.com/alerta-wandering-alarm-patch-p/0902.htm​)
+* Door or motion alarm kits notify the caregiver when for example the front door is opened, medication cabinet, … e.g. [door sensor](https://www.alzstore.com/door-alarm-sensor-kit-p/0070.htm​)
+* Special door locks/alarms prevent the PLWD from wandering or notifies the caregiver when the PLWD is wandering e.g. [door lock](https://www.alzstore.com/confounding-door-lock-p/0247.htm​)
                
 Most tracking systems use GPS signals, signals and/or WiFi and alert caregivers on the location of the person with PLWD, when the PLWD crosses digital fences, whether the PLWD missed an appointment, when the PLWD did not take his/her medication, ... ​
 The intended users of the tracking systems are mostly children, people with disorders, elderly, pets, luggage, vehicles, ...
@@ -184,35 +189,36 @@ There are different types of technologies for telecare:
 
 The pictures below provide a more in depth explanation on how these technologies can contribute to the telecare for informal carers and PLWD. 
 
-INSERT IMAGE
+>![Picture S7](https://github.com/imec-int/monument-plwd/blob/main/images/image-S7.png)
+***
 
-Figure X 
+Figure 7: Overview of types of telecare technologies
 
-Some examples of community alarms are: 
-Country independent alarm button: e.g.
-Country dependent system: e.g. UK: [Doro](https://www.doro.com/en-gb/care)
+An examples of community alarms is: 
+* Country dependent system: e.g. UK: [Doro](https://www.doro.com/en-gb/care)
 
 An example of a lifestyle monitoring device:
-Sensors monitoring behavior linking to alarm central: e.g. [Jane Belgium](https://www.meetjane.be/nl/jane-thuis) 
+* Sensors monitoring behavior linking to alarm central: e.g. [Jane Belgium](https://www.meetjane.be/nl/jane-thuis) 
                 
 ### e. Engagement, social participation & leisure
 With the increasing availability of tablets, smartphones and apps, there are many new options to help people stay in touch and engage with those close to them. They also offer opportunities for activities, which is important for supporting the wellbeing of a person with dementia. These can include reminiscence, creative activities (such as music), video calling and life story work 
 
 The pictures below provide a more in depth explanation on how these technologies can contribute to the engagement, social participation and leisure of informal carers and PLWD. 
 
-INSERT IMAGE
+>![Picture S8](https://github.com/imec-int/monument-plwd/blob/main/images/image-S8.png)
+***
 
-Figure X 
+Figure 8: Overview of types of engagement, social participation and leisure technologies 
 
 Some examples of technologies contributing to the engagement are: 
-Memory stimulating materials: photobooks, puzzles, … e.g. [Find my apps research project](https://findmyapps.onderzoek.io/ )
-Pictures helping to understand how the PLWD feels, what they would like to do or who they want to spend time with: e.g. [Talking mats](https://www.talkingmats.com/product/talking-mats-taster/​)
-Interaction and entertainment via robots: e.g. [Zora Robot](https://zorarobotics.be/robots/nao)
+* Memory stimulating materials: photobooks, puzzles, … e.g. [Find my apps research project](https://findmyapps.onderzoek.io/ )
+* Pictures helping to understand how the PLWD feels, what they would like to do or who they want to spend time with: e.g. [Talking mats](https://www.talkingmats.com/product/talking-mats-taster/​)
+* Interaction and entertainment via robots: e.g. [Zora Robot](https://zorarobotics.be/robots/nao)
 
 Some examples of technologies contributing to social participation: 
-Communication devices that allow to connect with the PLWD e.g. [Komp](https://www.noisolation.com/global/komp/) or [Praatbox](https://www.praatbox.be/) or [Independa](http://www.independa.com/wp-content/uploads/2015/08/independa-brochure.pdf​)
-A virtual lifeline that reflects the life of the PLWD and their interests, making conversations easier by providing points to connect with the PLWD: e.g. [Soulcenter](https://soulcenter.be/digitaal-platform )
-Loneliness video calls the PLWD at a given point in time to reduce loneliness and listen to their needs and concerns : e.g. [Youralcove](https://www.youralcove.com/pages/stay-connected​)
+* Communication devices that allow to connect with the PLWD e.g. [Komp](https://www.noisolation.com/global/komp/) or [Praatbox](https://www.praatbox.be/) or [Independa](http://www.independa.com/wp-content/uploads/2015/08/independa-brochure.pdf​)
+* A virtual lifeline that reflects the life of the PLWD and their interests, making conversations easier by providing points to connect with the PLWD: e.g. [Soulcenter](https://soulcenter.be/digitaal-platform )
+* Loneliness video calls the PLWD at a given point in time to reduce loneliness and listen to their needs and concerns : e.g. [Youralcove](https://www.youralcove.com/pages/stay-connected​)
         
 # 3. What are drivers and barriers for adopting asistive technologies?
 
@@ -250,11 +256,11 @@ Interest in technnology is high, but adoption is low. This might be an indicatio
 * Technology needs to be assistive (support informal caregiver).
 * Technology can not become ‘big brother’.
 
-**Stage of dementia **
+**Stage of dementia**
 * Mild and moderate stage of dementia creates higher interest in a platform with information for carers and individuals living with dementia.
 * Severe stage of dementia creates more interest in peace of mind (home monitoring) technologies.
 
-**Gender **
+**Gender**
 * Overall females are more willing to use technologies that can support their role as a carer, especially home monitoring technologies.
 
 **Education**
@@ -303,7 +309,8 @@ This lead to 4 initial ideas for conceptual solutions. The figure below gives an
 3. Monitoring
 4. Connection
 
-INSERT IMAGE 
+>![Picture S9](https://github.com/imec-int/monument-plwd/blob/main/images/image-S9.png)
+***
 
 _Figure 9: Preliminary conceptual ideas for a future solution_ 
                 
@@ -317,9 +324,10 @@ Sensing is the widely accepted term for gathering data via sensors to either bui
 Opportunistic sensing relies on the observed data and requires no input from the user. The advantage is that it lowers the burden on the user. The disadvantage is that is often technically difficult to build. Participatory sensing requires active user involvement in the data gathering process. The advantage is that you can get more contextual information on what is going on, for example emotions or insights into why certain things are happening. The disadvantage is that the system becomes dependent on enthusiasm and quality of feedback from user as well as intrusive and burden for user if same questions are asked multiple times.
 
 The picture below shows an overview of the different types of [contextual sensing](https://www.researchgate.net/publication/326311558_Taking_Real-Life_Seriously_An_Approach_to_Decomposing_Context_Beyond_Environment_in_Living_Labs) that are interesting for informal caregivers of PLWD: 
-INSERT IMAGE 
 
-Figure 10: Overview of contextual sensing
+>![Picture S10](https://github.com/imec-int/monument-plwd/blob/main/images/image-S10.png)
+***
+_Figure 10: Overview of contextual sensing_
 
 The table below provides an overview of existing sensors that can provide insights into the social context, for example interactions with other people or their presence: 
 
@@ -327,6 +335,8 @@ The table below provides an overview of existing sensors that can provide insigh
 | --- | --- |--- |--- |--- |
 | Microphone | Capture if the PLWD is having a conversation and how many people are participating | Anonymous, Measures sound waves that can provide insights via algorithms in: Crowd intensity, Speaker recognition, Location of speaker, Emotions during interaction, Visitor detection (doorbell) | For speaker recognition and location, each space should be measured so location can be calculated | 6 array microphone |
 | Camera | The camera detects whether other people are present in the room and might even detect whether they are having a conversation | Can provide more visual insights if interesting events are detected. It can count people or emotions during interaction | Intrusive, Not anonymous, Need multiple cameras for every room | Google vision kit, Nest camera | 
+
+_Table 1: Sensors to measure social context_
 
 
 The table below provides an overview of existing sensors that can provide insights into the tasks surrounding the user: 
@@ -340,6 +350,8 @@ The table below provides an overview of existing sensors that can provide insigh
 | Proximity sensors| Opening doors, windows, fridge, medication cabinet …to detect behavior |Simple 1-0 counting, Anonymous, Measure up to 0,3m from object, Long functional life |May not be compatible with all types of materials | EnOcean SDO 05|
 | Air quality sensor | Give indications towards environment of the PLWD: humidity can cause individuals to feel unwell | Can support a healthy living environment: e.g. voc, co2 treshold levels are reached | Only indicates the levels, does not take action |Grove - AHT20 I2C Industrial Grade Temperature and Humidity Sensor or Grove Multichannel gas sensor V2 |
 
+_Table 2: Sensors to measure task context_
+
 The table below provides an overview of existing sensors that can provide insights into the physical context surrounding the user: 
 
 | Sensor | Potential Use Case | Pro | Con | Potential Type | 
@@ -349,12 +361,16 @@ Only measures whether someone is close to sensor or in array of sensor |Grid eye
 | Radar Chip | Daily movements patterns |Can show the trajectory per individual in a house (motion detection and object interaction) |Does not give insights into who is moving, Noisy data |imec radar chip |
 | Lidar | Fine-grained mapping of rooms and movement inside, detect incoming persons |Privacy preserving | expensive | Garmin Lite lidar|
 
+_Table 3: Sensors to measure physical context_
+
 The table below provides an overview of existing sensors that can provide insights into the physical context surrounding the user: 
 
 | Sensor | Potential Use Case | Pro | Con | Potential Type | 
 | --- | --- |--- |--- |--- |
 | EDA/GSR | Warning caregiver when emotions of individual become too intense (e.g. stress) |Measures intensity of emotions via sweat secretion |Does not measure type of emotion | Meatwear (upcoming) |
 | HRV | Warning caregiver when emotions of individual become too intense (e.g. stress) |Relative direct and accurate measure of stress|Workout can influence the measurement|Byteflies|
+
+_Table 4: Sensors to measure experience_
 
 The table below provides an overview of gateway elements needed to flow data from one to another network: 
 
@@ -363,5 +379,7 @@ The table below provides an overview of gateway elements needed to flow data fro
 | Tiny computer | Limited investment, Fast implementation (more flexible, faster coding, scalable) | Consumes more power
 Need for SD card (regular RPI) or preprogramming (raspberry pi compute module) | Raspberry Pi 4 (Single board computer)|
 | Microcontroller | Allows to send real time data to gateway when connected to sensor , Multiple sensors can be connected if in same location |It increases the size of the sensor so it cannot easily be attached to smaller objects to measure interaction for example |Arduino uno rev 3 or feather|
+
+_Table 5: Gateway elements to allow dataflow
 
 Using these different components is only the beginning. The different sensors provide raw data. In order to interpret the data for example to recognise patterns, artificial intelligence will be needed. This can be to detect activities: running, sleeping, etc. Or for lifestyle pattern recognition; for example repeated behaviours and patterns. An interesting project in that regard to look at is: https://www.jainprojects.com
