@@ -345,7 +345,7 @@ The table below provides an overview of existing sensors that can provide insigh
 | --- | --- |--- |--- |--- |
 |Accelerometer + gyroscope| Movement in the house  excessive moving in the house might be indication of restlessness and stress |Measures: Direction of movement, Speed of movement, Rotation of movement |Must stick to person/devices |smartphone or [mbientlab](https://mbientlab.com) |
 | Pressure surface mat | Can measure whether individual has been in certain location for too long (e.g. bed, chair, …) Or leaves a certain area (doormat) | Measures pressure over larger surface | Binary response | [Pressure mat RS sensor](https://nl.rs-online.com/web/p/door-sensors-window-sensors/9184750) |
-| Smart Plugs | Measure Electricity usage which can deduce daily Patterns or danger: Cooking, Tv, Coffee making, … |Can be used to detect usage of electrical appliances | Easy to install by end users | With certain appliances it will be less convenient to plug in (for example oven) |  [Wemo](https://www.wemo.com) |
+| Smart Plugs | Measure Electricity usage which can deduce daily Patterns or danger: Cooking, Tv, Coffee making, … |Can be used to detect usage of electrical appliances | Easy to install by end users, with certain appliances it will be less convenient to plug in (e.g. fridge)|[Wemo](https://www.wemo.com) |
 | Sunlight sensor | Detect if sunlights enters the house (combination with weather data can give information if the PLWD opens the curtains) |Can detect all types of light sources: e.g. PLWD gets up at night and turns on the light |Depending on the room, light sensitivity might vary and extra calculations will need to happen to detect what is going on | [Sunlight sensor](https://wiki.seeedstudio.com/Grove-Sunlight_Sensor/) |
 | Proximity sensors| Opening doors, windows, fridge, medication cabinet …to detect behavior |Simple 1-0 counting, Anonymous, Measure up to 0,3m from object, Long functional life |May not be compatible with all types of materials | [EnOcean SDO 05](https://www.conrad.be/nl/p/nodon-sdo-2-1-05-deur-raamcontact-enocean-1666959.html)|
 | Air quality sensor | Give indications towards environment of the PLWD: humidity can cause individuals to feel unwell | Can support a healthy living environment: e.g. voc, co2 treshold levels are reached | Only indicates the levels, does not take action |[Temperature and Humidity sensor](https://www.seeedstudio.com/Grove-AHT20-I2C-Industrial-grade-temperature-and-humidity-sensor-p-4497.html) and [Gas sensor](https://wiki.seeedstudio.com/Grove-Multichannel-Gas-Sensor-V2/)|
@@ -356,8 +356,7 @@ The table below provides an overview of existing sensors that can provide insigh
 
 | Sensor | Potential Use Case | Pro | Con | Potential Type | 
 | --- | --- |--- |--- |--- |
-| Infrared sensor | People counting (e.g. entering or exiting the house) or automatic light system (fall prevention when waking up at night) |Measures infrared (IR) light radiating from objects in its field of view | Does not indicate who or what moves
-Only measures whether someone is close to sensor or in array of sensor |[Steinel HPD2](https://www.steinel.de/en/sensors-professional/products/products/sensors/presence-detectors/hpd2-033200.html)|
+| Infrared sensor | People counting (e.g. entering or exiting the house) or automatic light system (fall prevention when waking up at night) |Measures infrared (IR) light radiating from objects in its field of view | Does not indicate who or what moves, Only measures whether someone is close to sensor or in array of sensor |[Steinel HPD2](https://www.steinel.de/en/sensors-professional/products/products/sensors/presence-detectors/hpd2-033200.html)|
 | Radar Chip | Daily movements patterns |Can show the trajectory per individual in a house (motion detection and object interaction) |Does not give insights into who is moving, Noisy data |[imec radar chip](https://www.imec-int.com/en/79GHz-and-140GHz-radar-solutions/8-GHz-radar-for-smart-buildings) |
 | Lidar | Fine-grained mapping of rooms and movement inside, detect incoming persons |Privacy preserving | expensive | [Garmin Lite Lidar](https://www.garmin.com/fr-FR/p/557294)|
 
@@ -376,8 +375,7 @@ The table below provides an overview of gateway elements needed to flow data fro
 
 | Sensor | Pro | Con | Potential Type | 
 | --- |--- |--- |--- |
-| Tiny computer | Limited investment, Fast implementation (more flexible, faster coding, scalable) | Consumes more power
-Need for SD card (regular RPI) or preprogramming (raspberry pi compute module) | [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) (Single board computer)|
+| Tiny computer | Limited investment, Fast implementation (more flexible, faster coding, scalable) | Consumes more power, Need for SD card (regular RPI) or preprogramming (raspberry pi compute module) | [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) (Single board computer)|
 | Microcontroller | Allows to send real time data to gateway when connected to sensor , Multiple sensors can be connected if in same location |It increases the size of the sensor so it cannot easily be attached to smaller objects to measure interaction for example |[Arduino uno rev 3](https://store.arduino.cc/products/arduino-uno-rev3) or [Adafruit feather](https://www.kiwi-electronics.com/nl/adafruit-feathers-arduino-compatibel-230)|
 
 _Table 5: Gateway elements to allow dataflow
