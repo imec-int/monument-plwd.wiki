@@ -309,19 +309,24 @@ _Figure 9: Preliminary conceptual ideas for a future solution_
                 
 The different solutions should provide an individual tailored approach as each situation and individual is unique. 
                 
+#  5. What are potential sensing technologies we might use for the prototype of the future innovation? 
 
-Sensing: with smartphone and environmental sensors 
-Sensing is the widely accepted term for gathering data via sensors to either build contextual based software or to do research
-Opportunistic sensing: relies on the observed data and requires no input from the user
-Advantage: lowers the burden on the user
-Disadvantage: often technically difficult to build
-Participatory sensing: requires active user involvement in the data gathering process
-Advantage: helps to understand the user: e.g. emotions, why, …
-Disadvantage: dependent on enthusiasm and quality of feedback from user as well as intrusive and burden for user if same questions are asked multiple times
-Source: JA, Burke & Estrin, Deborah & Hansen, Mark & Parker, A & Nithya, R.Anitha & Reddy, S & Srivastava, M. (2006). Participatory Sensing. Workshop on World-Sensor-Web (WSW): Mobile Device Centric Sensor Networks and Applications. 
+[What is sensing?](https://www.researchgate.net/publication/228613934_Participatory_Sensing)
+Sensing is the widely accepted term for gathering data via sensors to either build contextual based software or to do research. There are two types of sensing, opportunistic and participatory sensing. 
+
+Opportunistic sensing relies on the observed data and requires no input from the user. The advantage is that it lowers the burden on the user. The disadvantage is that is often technically difficult to build. Participatory sensing requires active user involvement in the data gathering process. The advantage is that you can get more contextual information on what is going on, for example emotions or insights into why certain things are happening. The disadvantage is that the system becomes dependent on enthusiasm and quality of feedback from user as well as intrusive and burden for user if same questions are asked multiple times.
+
+The picture below shows an overview of the different types of [contextual sensing](https://www.researchgate.net/publication/326311558_Taking_Real-Life_Seriously_An_Approach_to_Decomposing_Context_Beyond_Environment_in_Living_Labs) that are interesting for informal caregivers of PLWD: 
+INSERT IMAGE 
+
+Figure 10: Overview of contextual sensing
+
+The table below provides an overview of existing sensors that can provide insights into the social context, for example interactions with other people or their presence: 
 
 | Sensor | Potential Use Case | Pro | Con | Potential Type | 
 | --- | --- |--- |--- |--- |
 | Microphone | Capture if the PLWD is having a conversation and how many people are participating | Anonymous, Measures sound waves that can provide insights via algorithms in: Crowd intensity, Speaker recognition, Location of speaker, Emotions during interaction, Visitor detection (doorbell) | For speaker recognition and location, each space should be measured so location can be calculated | 6 array microphone |
 | --- | --- |--- |--- |--- |
-| Camera | Potential Use Case | Pro | Con | Potential Type | 
+| Camera | The camera detects whether other people are present in the room and might even detect whether they are having a conversation | Can provide more visual insights if interesting events are detected. It can count people or emotions during interaction | Intrusive, Not anonymous, Need multiple cameras for every room | Google vision kit, Nest camera | 
+
+
