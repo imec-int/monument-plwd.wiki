@@ -333,8 +333,8 @@ The table below provides an overview of existing sensors that can provide insigh
 
 | Sensor | Potential Use Case | Pro | Con | Potential Type | 
 | --- | --- |--- |--- |--- |
-| Microphone | Capture if the PLWD is having a conversation and how many people are participating | Anonymous, Measures sound waves that can provide insights via algorithms in: Crowd intensity, Speaker recognition, Location of speaker, Emotions during interaction, Visitor detection (doorbell) | For speaker recognition and location, each space should be measured so location can be calculated | 6 array microphone |
-| Camera | The camera detects whether other people are present in the room and might even detect whether they are having a conversation | Can provide more visual insights if interesting events are detected. It can count people or emotions during interaction | Intrusive, Not anonymous, Need multiple cameras for every room | Google vision kit, Nest camera | 
+| Microphone | Capture if the PLWD is having a conversation and how many people are participating | Anonymous, Measures sound waves that can provide insights via algorithms in: Crowd intensity, Speaker recognition, Location of speaker, Emotions during interaction, Visitor detection (doorbell) | For speaker recognition and location, each space should be measured so location can be calculated | [6 array microphone](https://respeaker.io/6_mic_array/) |
+| Camera | The camera detects whether other people are present in the room and might even detect whether they are having a conversation | Can provide more visual insights if interesting events are detected. It can count people or emotions during interaction | Intrusive, Not anonymous, Need multiple cameras for every room | [Google vision kit](https://aiyprojects.withgoogle.com/vision-v1/), [Nest Camera](https://store.google.com/be/?pli=1&hl=nl) | 
 
 _Table 1: Sensors to measure social context_
 
@@ -343,12 +343,12 @@ The table below provides an overview of existing sensors that can provide insigh
 
 | Sensor | Potential Use Case | Pro | Con | Potential Type | 
 | --- | --- |--- |--- |--- |
-|Accelerometer + gyroscope| Movement in the house  excessive moving in the house might be indication of restlessness and stress |Measures: Direction of movement, Speed of movement, Rotation of movement |Must stick to person/devices |smartphone or mbientlab |
-| Pressure surface mat | Can measure whether individual has been in certain location for too long (e.g. bed, chair, …) Or leaves a certain area (doormat) | Measures pressure over larger surface | Binary response | Large mat rs pressure sensor |
-| Smart Plugs | Measure Electricity usage which can deduce daily Patterns or danger: Cooking, Tv, Coffee making, … |Can be used to detect usage of electrical appliances | Easy to install by end users | With certain appliances it will be less convenient to plug in (for example oven) | Wemo |
-| Sunlight sensor | Detect if sunlights enters the house (combination with weather data can give information if the PLWD opens the curtains) |Can detect all types of light sources: e.g. PLWD gets up at night and turns on the light |Depending on the room, light sensitivity might vary and extra calculations will need to happen to detect what is going on | Sunlight sensor |
-| Proximity sensors| Opening doors, windows, fridge, medication cabinet …to detect behavior |Simple 1-0 counting, Anonymous, Measure up to 0,3m from object, Long functional life |May not be compatible with all types of materials | EnOcean SDO 05|
-| Air quality sensor | Give indications towards environment of the PLWD: humidity can cause individuals to feel unwell | Can support a healthy living environment: e.g. voc, co2 treshold levels are reached | Only indicates the levels, does not take action |Grove - AHT20 I2C Industrial Grade Temperature and Humidity Sensor or Grove Multichannel gas sensor V2 |
+|Accelerometer + gyroscope| Movement in the house  excessive moving in the house might be indication of restlessness and stress |Measures: Direction of movement, Speed of movement, Rotation of movement |Must stick to person/devices |smartphone or [mbientlab](https://mbientlab.com) |
+| Pressure surface mat | Can measure whether individual has been in certain location for too long (e.g. bed, chair, …) Or leaves a certain area (doormat) | Measures pressure over larger surface | Binary response | [Pressure mat RS sensor](https://nl.rs-online.com/web/p/door-sensors-window-sensors/9184750) |
+| Smart Plugs | Measure Electricity usage which can deduce daily Patterns or danger: Cooking, Tv, Coffee making, … |Can be used to detect usage of electrical appliances | Easy to install by end users | With certain appliances it will be less convenient to plug in (for example oven) |  [Wemo](https://www.wemo.com) |
+| Sunlight sensor | Detect if sunlights enters the house (combination with weather data can give information if the PLWD opens the curtains) |Can detect all types of light sources: e.g. PLWD gets up at night and turns on the light |Depending on the room, light sensitivity might vary and extra calculations will need to happen to detect what is going on | [Sunlight sensor](https://wiki.seeedstudio.com/Grove-Sunlight_Sensor/) |
+| Proximity sensors| Opening doors, windows, fridge, medication cabinet …to detect behavior |Simple 1-0 counting, Anonymous, Measure up to 0,3m from object, Long functional life |May not be compatible with all types of materials | [EnOcean SDO 05](https://www.conrad.be/nl/p/nodon-sdo-2-1-05-deur-raamcontact-enocean-1666959.html)|
+| Air quality sensor | Give indications towards environment of the PLWD: humidity can cause individuals to feel unwell | Can support a healthy living environment: e.g. voc, co2 treshold levels are reached | Only indicates the levels, does not take action |[Temperature and Humidity sensor](https://www.seeedstudio.com/Grove-AHT20-I2C-Industrial-grade-temperature-and-humidity-sensor-p-4497.html) and [Gas sensor](https://wiki.seeedstudio.com/Grove-Multichannel-Gas-Sensor-V2/)|
 
 _Table 2: Sensors to measure task context_
 
@@ -357,9 +357,9 @@ The table below provides an overview of existing sensors that can provide insigh
 | Sensor | Potential Use Case | Pro | Con | Potential Type | 
 | --- | --- |--- |--- |--- |
 | Infrared sensor | People counting (e.g. entering or exiting the house) or automatic light system (fall prevention when waking up at night) |Measures infrared (IR) light radiating from objects in its field of view | Does not indicate who or what moves
-Only measures whether someone is close to sensor or in array of sensor |Grid eye array sensor, PIR, Steinel HPD2|
-| Radar Chip | Daily movements patterns |Can show the trajectory per individual in a house (motion detection and object interaction) |Does not give insights into who is moving, Noisy data |imec radar chip |
-| Lidar | Fine-grained mapping of rooms and movement inside, detect incoming persons |Privacy preserving | expensive | Garmin Lite lidar|
+Only measures whether someone is close to sensor or in array of sensor |[Steinel HPD2](https://www.steinel.de/en/sensors-professional/products/products/sensors/presence-detectors/hpd2-033200.html)|
+| Radar Chip | Daily movements patterns |Can show the trajectory per individual in a house (motion detection and object interaction) |Does not give insights into who is moving, Noisy data |[imec radar chip](https://www.imec-int.com/en/79GHz-and-140GHz-radar-solutions/8-GHz-radar-for-smart-buildings) |
+| Lidar | Fine-grained mapping of rooms and movement inside, detect incoming persons |Privacy preserving | expensive | [Garmin Lite Lidar](https://www.garmin.com/fr-FR/p/557294)|
 
 _Table 3: Sensors to measure physical context_
 
