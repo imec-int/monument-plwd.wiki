@@ -339,3 +339,29 @@ The table below provides an overview of existing sensors that can provide insigh
 | Sunlight sensor | Detect if sunlights enters the house (combination with weather data can give information if the PLWD opens the curtains) |Can detect all types of light sources: e.g. PLWD gets up at night and turns on the light |Depending on the room, light sensitivity might vary and extra calculations will need to happen to detect what is going on | Sunlight sensor |
 | Proximity sensors| Opening doors, windows, fridge, medication cabinet …to detect behavior |Simple 1-0 counting, Anonymous, Measure up to 0,3m from object, Long functional life |May not be compatible with all types of materials | EnOcean SDO 05|
 | Air quality sensor | Give indications towards environment of the PLWD: humidity can cause individuals to feel unwell | Can support a healthy living environment: e.g. voc, co2 treshold levels are reached | Only indicates the levels, does not take action |Grove - AHT20 I2C Industrial Grade Temperature and Humidity Sensor or Grove Multichannel gas sensor V2 |
+
+The table below provides an overview of existing sensors that can provide insights into the physical context surrounding the user: 
+
+| Sensor | Potential Use Case | Pro | Con | Potential Type | 
+| --- | --- |--- |--- |--- |
+| Infrared sensor | People counting (e.g. entering or exiting the house) or automatic light system (fall prevention when waking up at night) |Measures infrared (IR) light radiating from objects in its field of view | Does not indicate who or what moves
+Only measures whether someone is close to sensor or in array of sensor |Grid eye array sensor, PIR, Steinel HPD2|
+| Radar Chip | Daily movements patterns |Can show the trajectory per individual in a house (motion detection and object interaction) |Does not give insights into who is moving, Noisy data |imec radar chip |
+| Lidar | Fine-grained mapping of rooms and movement inside, detect incoming persons |Privacy preserving | expensive | Garmin Lite lidar|
+
+The table below provides an overview of existing sensors that can provide insights into the physical context surrounding the user: 
+
+| Sensor | Potential Use Case | Pro | Con | Potential Type | 
+| --- | --- |--- |--- |--- |
+| EDA/GSR | Warning caregiver when emotions of individual become too intense (e.g. stress) |Measures intensity of emotions via sweat secretion |Does not measure type of emotion | Meatwear (upcoming) |
+| HRV | Warning caregiver when emotions of individual become too intense (e.g. stress) |Relative direct and accurate measure of stress|Workout can influence the measurement|Byteflies|
+
+The table below provides an overview of gateway elements needed to flow data from one to another network: 
+
+| Sensor | Pro | Con | Potential Type | 
+| --- |--- |--- |--- |
+| Tiny computer | Limited investment, Fast implementation (more flexible, faster coding, scalable) | Consumes more power
+Need for SD card (regular RPI) or preprogramming (raspberry pi compute module) | Raspberry Pi 4 (Single board computer)|
+| Microcontroller | Allows to send real time data to gateway when connected to sensor , Multiple sensors can be connected if in same location |It increases the size of the sensor so it cannot easily be attached to smaller objects to measure interaction for example |Arduino uno rev 3 or feather|
+
+Using these different components is only the beginning. The different sensors provide raw data. In order to interpret the data for example to recognise patterns, artificial intelligence will be needed. This can be to detect activities: running, sleeping, etc. Or for lifestyle pattern recognition; for example repeated behaviours and patterns. An interesting project in that regard to look at is: https://www.jainprojects.com
